@@ -2,7 +2,7 @@
 import matplotlib.pyplot as plt
 import pandas as pd
 
-# Below 75% supply, family doctor care officially counts as under-supplied
+# Below 75% supply, the official rules start an under-supply check for family doctors (Bedarfsplanungs-Richtlinie)
 THRESHOLD = 75
 
 df = pd.read_csv("results/bavaria_areas.csv")

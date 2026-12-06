@@ -17,7 +17,7 @@ Which of Bavaria's 204 planning areas (Planungsbereiche) have the highest risk o
 
 ## 🔍 Key findings
 
-- **Today, only 3 of 204 areas** are below the official 75% under-supply line.
+- **Today, only 3 of 204 areas** are below 75%, the official threshold at which under-supply of family doctors is examined.
 - **In a worst case where all doctors aged 60+ retire without replacement, 152 of 204 areas** would fall below 75%.
 - **Dinkelsbühl** (Mittelfranken) is most at risk: 13 of its 17 family doctors (76%) are 60+, so supply could drop from 84% to about 20%.
 - **Ansbach Nord** is already under-supplied today (73%), and 64% of its doctors are 60+.
@@ -44,6 +44,7 @@ Two clusters stand out: western Mittelfranken around Ansbach and Dinkelsbühl, a
 - The worst case is **not a prediction**: not every doctor aged 60+ retires at once, and new doctors open practices. It shows where the risk is highest.
 - Supply levels use full-time equivalents from the official needs planning (Bedarfsplanung), while the 60+ share counts people.
 - The data is one snapshot (August 2026).
+- Below 75%, the official rules (Bedarfsplanungs-Richtlinie) make an area a candidate for under-supply; a regional committee makes the final decision. This project uses 75% as a simple line, not as that decision.
 - On the map, each dot marks the main town of a planning area, not its full shape. One area (Spessart) has no single main town and is not on the map.
 - Some areas have only a few doctors (for example 11 in Ansbach Nord), so a single retirement changes the percentages a lot.
 
