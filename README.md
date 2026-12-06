@@ -33,11 +33,18 @@ Which of Bavaria's 204 planning areas (Planungsbereiche) have the highest risk o
 
 The full ranking of all 204 areas is in [results/risk_ranking.csv](results/risk_ranking.csv).
 
+### 🗺️ Map
+
+![Map of Bavaria with one dot per planning area, coloured by worst-case supply level](results/risk_map.png)
+
+Two clusters stand out: western Mittelfranken around Ansbach and Dinkelsbühl, and Rottal-Inn around Eggenfelden.
+
 ## ⚠️ Limitations
 
 - The worst case is **not a prediction**: not every doctor aged 60+ retires at once, and new doctors open practices. It shows where the risk is highest.
 - Supply levels use full-time equivalents from the official needs planning (Bedarfsplanung), while the 60+ share counts people.
 - The data is one snapshot (August 2026).
+- On the map, each dot marks the main town of a planning area, not its full shape. One area (Spessart) has no single main town and is not on the map.
 - Some areas have only a few doctors (for example 11 in Ansbach Nord), so a single retirement changes the percentages a lot.
 
 ## 🛠️ How it works
@@ -45,6 +52,9 @@ The full ranking of all 204 areas is in [results/risk_ranking.csv](results/risk_
 1. `build_table.py` reads all 442 pages of the KVB PDF with pdfplumber and extracts the numbers for every planning area into `results/bavaria_areas.csv`.
 2. `risk_score.py` calculates the share of doctors aged 60+ and the worst-case supply level, saves `results/risk_ranking.csv` and draws the chart.
 3. `check_data.py` tests the extracted table: 204 areas, no empty cells, sensible values, and a spot check against the PDF.
+
+4. `locate_areas.py` finds a map position for each area by matching its name to a town in GeoNames, preferring towns in the same region. It places 203 of 204 areas.
+5. `make_map.py` draws the map of Bavaria with one dot per area.
 
 `experiments/extract_one_page.py` was my first test: reading a single page of the PDF.
 
@@ -57,11 +67,20 @@ wget -O data/kvb_hausaerzte_2026.pdf https://www.kvb.de/fileadmin/kvb/Ueber-uns/
 python build_table.py
 python check_data.py
 python risk_score.py
+
+# for the map
+wget -O data/DE.zip https://download.geonames.org/export/dump/DE.zip && unzip -o data/DE.zip DE.txt -d data
+wget -O data/bundeslaender.geojson https://raw.githubusercontent.com/isellsoap/deutschlandGeoJSON/main/2_bundeslaender/3_mittel.geo.json
+wget -O data/kreise.geojson https://raw.githubusercontent.com/isellsoap/deutschlandGeoJSON/main/4_kreise/3_mittel.geo.json
+python locate_areas.py
+python make_map.py
 ```
 
 ## 📚 Data source
 
 [KVB Versorgungsatlas Hausärzte](https://www.kvb.de/fileadmin/kvb/Ueber-uns/Versorgungssituation/Versorgungsatlas/KVB-Versorgungsatlas-Hausaerzte.pdf), Kassenärztliche Vereinigung Bayerns, August 2026. The PDF itself is not included in this repository.
+
+For the map: town positions from [GeoNames](https://www.geonames.org/) (CC BY 4.0) and borders from [deutschlandGeoJSON](https://github.com/isellsoap/deutschlandGeoJSON). These files are downloaded, not included.
 
 ## 📄 License
 
@@ -69,4 +88,4 @@ The **code** is MIT licensed (see [LICENSE](LICENSE)). The **data** in `results/
 
 ## 📈 Status
 
-✅ Version 1 finished (December 2026). Ideas for next steps: a map of Bavaria, and comparing with older editions of the atlas.
+✅ Version 2 finished (December 2026): added a map of Bavaria. Ideas for next steps: comparing with older editions of the atlas.
