@@ -1,34 +1,63 @@
-# 🩺 Which Bavarian districts will run out of family doctors first?
+# 🩺 Which Bavarian areas will run out of family doctors first?
 
 A Python data project about the family doctor (Hausarzt) shortage in Bavaria, Germany.
 
+![Top 15 planning areas most at risk of a family doctor shortage](results/top15_risk.png)
+
 ## 💡 Why this project
 
-I study Health Informatics at THD in Pfarrkirchen (Rottal-Inn, Lower Bavaria). In rural Bavaria, many family doctor positions are empty and many doctors are close to retirement. I want to find out which districts are most at risk in the coming years.
+I study Health Informatics at THD in Pfarrkirchen (Rottal-Inn, Lower Bavaria). In rural Bavaria, many family doctor positions are empty and many doctors are close to retirement. I wanted to find out which areas are most at risk in the coming years.
 
 ## ❓ Research question
 
-Which Bavarian districts (Landkreise) have the highest risk of a family doctor shortage, based on:
+Which of Bavaria's 204 planning areas (Planungsbereiche) have the highest risk of a family doctor shortage, based on:
 
-- how many family doctors there are per 100,000 inhabitants today
-- how many of these doctors are 60 or older (soon retiring)
+- the supply level today (Versorgungsgrad)
+- the share of family doctors who are 60 or older
 
-## 🗺️ Plan
+## 🔍 Key findings
 
-- Collect public data (KVB Versorgungsatlas, Deutschlandatlas, Destatis)
-- Clean the data with Python (pandas)
-- Build a simple risk score for each district
-- Show the results with charts and a map
-- Write down my findings
+- **Today, only 3 of 204 areas** are below the official 75% under-supply line.
+- **In a worst case where all doctors aged 60+ retire without replacement, 152 of 204 areas** would fall below 75%.
+- **Dinkelsbühl** (Mittelfranken) is most at risk: 13 of its 17 family doctors (76%) are 60+, so supply could drop from 84% to about 20%.
+- **Ansbach Nord** is already under-supplied today (73%), and 64% of its doctors are 60+.
+- **Rottal-Inn is a hotspot:** Eggenfelden Nord ranks #3 and Eggenfelden Süd #10.
 
-## 🛠️ Tools
+| Rank | Area | Region | Supply today | Doctors 60+ | Worst case |
+|---:|---|---|---:|---:|---:|
+| 1 | Dinkelsbühl | Mittelfranken | 84% | 76% | 20% |
+| 2 | Ansbach Nord | Mittelfranken | 73% | 64% | 27% |
+| 3 | Eggenfelden Nord | Niederbayern | 86% | 64% | 31% |
+| 4 | Wassertrüdingen | Mittelfranken | 76% | 56% | 34% |
+| 5 | Oettingen | Schwaben | 78% | 55% | 36% |
 
-Python, pandas, matplotlib, Jupyter Notebook / Google Colab
+The full ranking of all 204 areas is in [results/risk_ranking.csv](results/risk_ranking.csv).
+
+## ⚠️ Limitations
+
+- The worst case is **not a prediction**: not every doctor aged 60+ retires at once, and new doctors open practices. It shows where the risk is highest.
+- Supply levels use full-time equivalents from the official needs planning (Bedarfsplanung), while the 60+ share counts people.
+- The data is one snapshot (August 2026).
+
+## 🛠️ How it works
+
+1. `build_table.py` reads all 442 pages of the KVB PDF with pdfplumber and extracts the numbers for every planning area into `results/bavaria_areas.csv`.
+2. `risk_score.py` calculates the share of doctors aged 60+ and the worst-case supply level, saves `results/risk_ranking.csv` and draws the chart.
+
+## ▶️ How to run
+
+```bash
+pip install -r requirements.txt
+mkdir -p data
+wget -O data/kvb_hausaerzte_2026.pdf https://www.kvb.de/fileadmin/kvb/Ueber-uns/Versorgungssituation/Versorgungsatlas/KVB-Versorgungsatlas-Hausaerzte.pdf
+python build_table.py
+python risk_score.py
+```
+
+## 📚 Data source
+
+[KVB Versorgungsatlas Hausärzte](https://www.kvb.de/fileadmin/kvb/Ueber-uns/Versorgungssituation/Versorgungsatlas/KVB-Versorgungsatlas-Hausaerzte.pdf), Kassenärztliche Vereinigung Bayerns, August 2026. The PDF itself is not included in this repository.
 
 ## 📈 Status
 
-🚧 Work in progress, started December 2026.
-
-## 📚 Data sources
-
-Will be listed here with links once the data is collected.
+✅ Version 1 finished (December 2026). Ideas for next steps: a map of Bavaria, and comparing with older editions of the atlas.
