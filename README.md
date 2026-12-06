@@ -38,11 +38,15 @@ The full ranking of all 204 areas is in [results/risk_ranking.csv](results/risk_
 - The worst case is **not a prediction**: not every doctor aged 60+ retires at once, and new doctors open practices. It shows where the risk is highest.
 - Supply levels use full-time equivalents from the official needs planning (Bedarfsplanung), while the 60+ share counts people.
 - The data is one snapshot (August 2026).
+- Some areas have only a few doctors (for example 11 in Ansbach Nord), so a single retirement changes the percentages a lot.
 
 ## 🛠️ How it works
 
 1. `build_table.py` reads all 442 pages of the KVB PDF with pdfplumber and extracts the numbers for every planning area into `results/bavaria_areas.csv`.
 2. `risk_score.py` calculates the share of doctors aged 60+ and the worst-case supply level, saves `results/risk_ranking.csv` and draws the chart.
+3. `check_data.py` tests the extracted table: 204 areas, no empty cells, sensible values, and a spot check against the PDF.
+
+`experiments/extract_one_page.py` was my first test: reading a single page of the PDF.
 
 ## ▶️ How to run
 
@@ -51,12 +55,17 @@ pip install -r requirements.txt
 mkdir -p data
 wget -O data/kvb_hausaerzte_2026.pdf https://www.kvb.de/fileadmin/kvb/Ueber-uns/Versorgungssituation/Versorgungsatlas/KVB-Versorgungsatlas-Hausaerzte.pdf
 python build_table.py
+python check_data.py
 python risk_score.py
 ```
 
 ## 📚 Data source
 
 [KVB Versorgungsatlas Hausärzte](https://www.kvb.de/fileadmin/kvb/Ueber-uns/Versorgungssituation/Versorgungsatlas/KVB-Versorgungsatlas-Hausaerzte.pdf), Kassenärztliche Vereinigung Bayerns, August 2026. The PDF itself is not included in this repository.
+
+## 📄 License
+
+The **code** is MIT licensed (see [LICENSE](LICENSE)). The **data** in `results/` is derived from the KVB Versorgungsatlas and belongs to the Kassenärztliche Vereinigung Bayerns. It is not covered by the MIT license.
 
 ## 📈 Status
 
