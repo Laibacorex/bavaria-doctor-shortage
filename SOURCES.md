@@ -10,8 +10,9 @@ Each file's SHA-256 fingerprint is saved in [`checksums.sha256`](checksums.sha25
 |---|---|
 | Publisher | Kassenärztliche Vereinigung Bayerns (KVB) |
 | URL | https://www.kvb.de/fileadmin/kvb/Ueber-uns/Versorgungssituation/Versorgungsatlas/KVB-Versorgungsatlas-Hausaerzte.pdf |
-| Edition used | August 2026, 442 pages |
+| Edition used | August 2026, 442 pages, 48.4 MB (PDF metadata: created 27 Jul 2026, last modified 25 Aug 2026) |
 | Downloaded on | _add date_ |
+| Verified | 7 Dec 2026: rebuilding `results/bavaria_areas.csv` from this file gives a byte-identical table |
 | Saved as | `data/kvb_hausaerzte_2026.pdf` |
 | Used by | `build_table.py` → `results/bavaria_areas.csv` |
 | Licence | No open licence is stated. The content belongs to the KVB. The PDF is not redistributed here. |
