@@ -39,6 +39,25 @@ The full ranking of all 204 areas is in [data/processed/risk_ranking.csv](data/p
 
 Two clusters stand out: western Mittelfranken around Ansbach and Dinkelsbühl, and Rottal-Inn around Eggenfelden.
 
+## 🏛️ Official status compared with this ranking
+
+Whether an area is officially under-supplied is decided by the regional committee (*Landesausschuss der Ärzte und Krankenkassen in Bayern*), not by the 75% line alone. There is no single published list, so I collected every decision for family doctors from the KVB's announcements, one row per decision with its source, in [data/manual/official_decisions.csv](data/manual/official_decisions.csv). `official_status.py` takes the latest decision on or before 7 August 2026 (the atlas date) for each area.
+
+On 7 August 2026, **16 areas had an active official finding**: 6 under-supply and 10 threatened under-supply.
+
+| Rank in this project | Area | Official status (decision date) |
+|---:|---|---|
+| 1 | Dinkelsbühl | threatened under-supply (19.05.2026) |
+| 2 | Ansbach Nord | under-supply (13.11.2025) |
+| 3 | Eggenfelden Nord | threatened under-supply (13.11.2025) |
+| 4 | Wassertrüdingen | under-supply (05.05.2022) |
+| 5 | Oettingen | under-supply (19.05.2026) |
+
+- **All 5 of the top 5 and 10 of the top 15** in this ranking have an active official finding. 15 of the 16 officially flagged areas are in the top 37 of 204.
+- Four areas in the top 15 have **no published finding**: Eichstätt, Bad Windsheim, Eggenfelden Süd and Bad Kissingen. The scenario suggests they are worth watching.
+- This agreement is partly built in: both the committee and this ranking start from the supply level. The ranking adds the age of the doctors, which the official status does not use directly.
+- Full table: [data/processed/official_status.csv](data/processed/official_status.csv). Six older findings could not be confirmed as still active, and four areas with old findings now have admission restrictions for oversupply; both are marked as such.
+
 ## ⚠️ Limitations
 
 - The worst case is **not a prediction**: not every doctor aged 60+ retires at once, and new doctors open practices. It shows where the risk is highest.
@@ -53,6 +72,7 @@ Two clusters stand out: western Mittelfranken around Ansbach and Dinkelsbühl, a
 | Folder | What's in it | In Git? |
 |---|---|---|
 | `data/raw/` | Original downloads, never edited (see [SOURCES.md](SOURCES.md)) | No, download them yourself |
+| `data/manual/` | Official committee decisions, collected by hand, each with its source | Yes |
 | `data/processed/` | Tables made by the scripts | Yes |
 | `figures/` | Charts and maps made by the scripts | Yes |
 
@@ -68,6 +88,7 @@ Two clusters stand out: western Mittelfranken around Ansbach and Dinkelsbühl, a
 
 4. `locate_areas.py` finds a map position for each area by matching its name to a town in GeoNames, preferring towns in the same region. It places 203 of 204 areas.
 5. `make_map.py` draws the map of Bavaria with one dot per area.
+6. `official_status.py` combines the hand-collected committee decisions in `data/manual/` into one official status per area on 7 August 2026.
 
 `experiments/extract_one_page.py` was my first test: reading a single page of the PDF.
 
@@ -80,8 +101,9 @@ wget -O data/raw/kvb_hausaerzte_2026.pdf https://www.kvb.de/fileadmin/kvb/Ueber-
 python record_sources.py   # first time only: saves the files' fingerprints
 python build_table.py
 python check_data.py
-python -m unittest discover -s tests   # 20 tests: helpers + a second PDF reader re-checks every number
+python -m unittest discover -s tests   # 26 tests: helpers, official status, and a second PDF reader re-checks every number
 python risk_score.py
+python official_status.py
 
 # for the map
 wget -O data/raw/DE.zip https://download.geonames.org/export/dump/DE.zip && unzip -o data/raw/DE.zip DE.txt -d data/raw
