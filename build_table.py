@@ -5,22 +5,10 @@ import re
 
 import pdfplumber
 
+from helpers import find, german_number
+
 PDF_FILE = "data/raw/kvb_hausaerzte_2026.pdf"
 OUTPUT_FILE = "data/processed/bavaria_areas.csv"
-
-
-def german_number(text):
-    """Turn German numbers like '41.643' or '95,24' into Python numbers."""
-    if text is None:
-        return None
-    return float(text.replace(".", "").replace(",", "."))
-
-
-def find(pattern, text):
-    """Return the first match of the pattern, or None if it is not there."""
-    match = re.search(pattern, text)
-    return match.group(1) if match else None
-
 
 areas = {}
 
