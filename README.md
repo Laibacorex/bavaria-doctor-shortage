@@ -52,7 +52,7 @@ Two clusters stand out: western Mittelfranken around Ansbach and Dinkelsbühl, a
 
 1. `build_table.py` reads all 442 pages of the KVB PDF with pdfplumber and extracts the numbers for every planning area into `results/bavaria_areas.csv`.
 2. `risk_score.py` calculates the share of doctors aged 60+ and the worst-case supply level, saves `results/risk_ranking.csv` and draws the chart.
-3. `check_data.py` tests the extracted table: 204 areas, no empty cells, sensible values, and a spot check against the PDF.
+3. `check_data.py` first checks that the PDF is the exact edition this project used (its SHA-256 fingerprint, recorded by `record_sources.py`). Then it tests the extracted table: 204 areas, no empty cells, sensible values, and a spot check against the PDF.
 
 4. `locate_areas.py` finds a map position for each area by matching its name to a town in GeoNames, preferring towns in the same region. It places 203 of 204 areas.
 5. `make_map.py` draws the map of Bavaria with one dot per area.
@@ -65,6 +65,7 @@ Two clusters stand out: western Mittelfranken around Ansbach and Dinkelsbühl, a
 pip install -r requirements.txt
 mkdir -p data
 wget -O data/kvb_hausaerzte_2026.pdf https://www.kvb.de/fileadmin/kvb/Ueber-uns/Versorgungssituation/Versorgungsatlas/KVB-Versorgungsatlas-Hausaerzte.pdf
+python record_sources.py   # first time only: saves the files' fingerprints
 python build_table.py
 python check_data.py
 python risk_score.py
@@ -79,7 +80,7 @@ python make_map.py
 
 ## 📚 Data source
 
-[KVB Versorgungsatlas Hausärzte](https://www.kvb.de/fileadmin/kvb/Ueber-uns/Versorgungssituation/Versorgungsatlas/KVB-Versorgungsatlas-Hausaerzte.pdf), Kassenärztliche Vereinigung Bayerns, August 2026. The PDF itself is not included in this repository.
+[KVB Versorgungsatlas Hausärzte](https://www.kvb.de/fileadmin/kvb/Ueber-uns/Versorgungssituation/Versorgungsatlas/KVB-Versorgungsatlas-Hausaerzte.pdf), Kassenärztliche Vereinigung Bayerns, August 2026. The PDF itself is not included in this repository. Editions, download dates, licences and file fingerprints for every source are in [SOURCES.md](SOURCES.md).
 
 For the map: town positions from [GeoNames](https://www.geonames.org/) (CC BY 4.0) and borders from [deutschlandGeoJSON](https://github.com/isellsoap/deutschlandGeoJSON). These files are downloaded, not included.
 

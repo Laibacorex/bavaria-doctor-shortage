@@ -1,5 +1,36 @@
 """Quality checks for the extracted table. Run this after build_table.py."""
+import hashlib
+import os
+import sys
+
 import pandas as pd
+
+PDF_FILE = "data/kvb_hausaerzte_2026.pdf"
+CHECKSUM_FILE = "checksums.sha256"
+
+# 0. The PDF must be exactly the edition this project was built on (see SOURCES.md)
+if not os.path.exists(CHECKSUM_FILE):
+    sys.exit(f"Stop: {CHECKSUM_FILE} is missing. Run record_sources.py once (see SOURCES.md).")
+if not os.path.exists(PDF_FILE):
+    sys.exit(f"Stop: {PDF_FILE} is missing. Download it first (see README).")
+
+expected_hash = None
+with open(CHECKSUM_FILE, encoding="utf-8") as f:
+    for line in f:
+        if line.strip().endswith(PDF_FILE):
+            expected_hash = line.split()[0]
+if expected_hash is None:
+    sys.exit(f"Stop: no fingerprint for {PDF_FILE} in {CHECKSUM_FILE}. Run record_sources.py.")
+
+digest = hashlib.sha256()
+with open(PDF_FILE, "rb") as f:
+    for chunk in iter(lambda: f.read(1024 * 1024), b""):
+        digest.update(chunk)
+if digest.hexdigest() != expected_hash:
+    sys.exit(
+        f"Stop: {PDF_FILE} is a different file than the one this project was built on.\n"
+        "The KVB has probably published a new edition. See SOURCES.md before going on."
+    )
 
 df = pd.read_csv("results/bavaria_areas.csv")
 
@@ -24,4 +55,4 @@ expected = {"inhabitants": 41643, "doctors": 27, "doctors_fte": 23.25,
 for column, value in expected.items():
     assert abs(row[column] - value) < 0.001, f"Eggenfelden Süd {column}: {row[column]} != {value}"
 
-print("All checks passed:", len(df), "areas")
+print("All checks passed:", len(df), "areas, PDF fingerprint matches SOURCES.md")
