@@ -62,6 +62,8 @@ Two clusters stand out: western Mittelfranken around Ansbach and Dinkelsbühl, a
 2. `risk_score.py` calculates the share of doctors aged 60+ and the worst-case supply level, saves `data/processed/risk_ranking.csv` and draws the chart.
 3. `check_data.py` first checks that the PDF is the exact edition this project used (its SHA-256 fingerprint, recorded by `record_sources.py`). Then it tests the extracted table: 204 areas, no empty cells, sensible values, and a spot check against the PDF.
 
+   `tests/test_helpers.py` checks the small shared functions in `helpers.py` (German number format, the worst-case formula, town name matching) with 17 known answers.
+
    `tests/test_extraction.py` goes further: a second, independent PDF reader (pypdfium2) re-reads all 204 areas and compares all 1,224 numbers with the table. It also checks that the doctor count is the same on both pages of each area.
 
 4. `locate_areas.py` finds a map position for each area by matching its name to a town in GeoNames, preferring towns in the same region. It places 203 of 204 areas.
@@ -72,13 +74,13 @@ Two clusters stand out: western Mittelfranken around Ansbach and Dinkelsbühl, a
 ## ▶️ How to run
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements.txt   # exact versions, tested with Python 3.14.2
 mkdir -p data/raw
 wget -O data/raw/kvb_hausaerzte_2026.pdf https://www.kvb.de/fileadmin/kvb/Ueber-uns/Versorgungssituation/Versorgungsatlas/KVB-Versorgungsatlas-Hausaerzte.pdf
 python record_sources.py   # first time only: saves the files' fingerprints
 python build_table.py
 python check_data.py
-python -m unittest tests/test_extraction.py   # second PDF reader re-checks every number
+python -m unittest discover -s tests   # 20 tests: helpers + a second PDF reader re-checks every number
 python risk_score.py
 
 # for the map
