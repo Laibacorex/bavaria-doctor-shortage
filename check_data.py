@@ -5,7 +5,7 @@ import sys
 
 import pandas as pd
 
-PDF_FILE = "data/kvb_hausaerzte_2026.pdf"
+PDF_FILE = "data/raw/kvb_hausaerzte_2026.pdf"
 CHECKSUM_FILE = "checksums.sha256"
 
 # 0. The PDF must be exactly the edition this project was built on (see SOURCES.md)
@@ -32,7 +32,7 @@ if digest.hexdigest() != expected_hash:
         "The KVB has probably published a new edition. See SOURCES.md before going on."
     )
 
-df = pd.read_csv("results/bavaria_areas.csv")
+df = pd.read_csv("data/processed/bavaria_areas.csv")
 
 # 1. Every planning area was found, and none twice
 assert len(df) == 204, f"Expected 204 areas, found {len(df)}"

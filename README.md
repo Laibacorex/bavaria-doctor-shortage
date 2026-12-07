@@ -2,7 +2,7 @@
 
 A Python data project about the family doctor (Hausarzt) shortage in Bavaria, Germany.
 
-![Top 15 planning areas most at risk of a family doctor shortage](results/top15_risk.png)
+![Top 15 planning areas most at risk of a family doctor shortage](figures/top15_risk.png)
 
 ## 💡 Why this project
 
@@ -31,11 +31,11 @@ Which of Bavaria's 204 planning areas (Planungsbereiche) have the highest risk o
 | 4 | Wassertrüdingen | Mittelfranken | 76% | 56% | 34% |
 | 5 | Oettingen | Schwaben | 78% | 55% | 36% |
 
-The full ranking of all 204 areas is in [results/risk_ranking.csv](results/risk_ranking.csv).
+The full ranking of all 204 areas is in [data/processed/risk_ranking.csv](data/processed/risk_ranking.csv).
 
 ### 🗺️ Map
 
-![Map of Bavaria with one dot per planning area, coloured by worst-case supply level](results/risk_map.png)
+![Map of Bavaria with one dot per planning area, coloured by worst-case supply level](figures/risk_map.png)
 
 Two clusters stand out: western Mittelfranken around Ansbach and Dinkelsbühl, and Rottal-Inn around Eggenfelden.
 
@@ -48,10 +48,18 @@ Two clusters stand out: western Mittelfranken around Ansbach and Dinkelsbühl, a
 - On the map, each dot marks the main town of a planning area, not its full shape. One area (Spessart) has no single main town and is not on the map.
 - Some areas have only a few doctors (for example 11 in Ansbach Nord), so a single retirement changes the percentages a lot.
 
+## 📁 Folders
+
+| Folder | What's in it | In Git? |
+|---|---|---|
+| `data/raw/` | Original downloads, never edited (see [SOURCES.md](SOURCES.md)) | No, download them yourself |
+| `data/processed/` | Tables made by the scripts | Yes |
+| `figures/` | Charts and maps made by the scripts | Yes |
+
 ## 🛠️ How it works
 
-1. `build_table.py` reads all 442 pages of the KVB PDF with pdfplumber and extracts the numbers for every planning area into `results/bavaria_areas.csv`.
-2. `risk_score.py` calculates the share of doctors aged 60+ and the worst-case supply level, saves `results/risk_ranking.csv` and draws the chart.
+1. `build_table.py` reads all 442 pages of the KVB PDF with pdfplumber and extracts the numbers for every planning area into `data/processed/bavaria_areas.csv`.
+2. `risk_score.py` calculates the share of doctors aged 60+ and the worst-case supply level, saves `data/processed/risk_ranking.csv` and draws the chart.
 3. `check_data.py` first checks that the PDF is the exact edition this project used (its SHA-256 fingerprint, recorded by `record_sources.py`). Then it tests the extracted table: 204 areas, no empty cells, sensible values, and a spot check against the PDF.
 
 4. `locate_areas.py` finds a map position for each area by matching its name to a town in GeoNames, preferring towns in the same region. It places 203 of 204 areas.
@@ -63,17 +71,17 @@ Two clusters stand out: western Mittelfranken around Ansbach and Dinkelsbühl, a
 
 ```bash
 pip install -r requirements.txt
-mkdir -p data
-wget -O data/kvb_hausaerzte_2026.pdf https://www.kvb.de/fileadmin/kvb/Ueber-uns/Versorgungssituation/Versorgungsatlas/KVB-Versorgungsatlas-Hausaerzte.pdf
+mkdir -p data/raw
+wget -O data/raw/kvb_hausaerzte_2026.pdf https://www.kvb.de/fileadmin/kvb/Ueber-uns/Versorgungssituation/Versorgungsatlas/KVB-Versorgungsatlas-Hausaerzte.pdf
 python record_sources.py   # first time only: saves the files' fingerprints
 python build_table.py
 python check_data.py
 python risk_score.py
 
 # for the map
-wget -O data/DE.zip https://download.geonames.org/export/dump/DE.zip && unzip -o data/DE.zip DE.txt -d data
-wget -O data/bundeslaender.geojson https://raw.githubusercontent.com/isellsoap/deutschlandGeoJSON/main/2_bundeslaender/3_mittel.geo.json
-wget -O data/kreise.geojson https://raw.githubusercontent.com/isellsoap/deutschlandGeoJSON/main/4_kreise/3_mittel.geo.json
+wget -O data/raw/DE.zip https://download.geonames.org/export/dump/DE.zip && unzip -o data/raw/DE.zip DE.txt -d data/raw
+wget -O data/raw/bundeslaender.geojson https://raw.githubusercontent.com/isellsoap/deutschlandGeoJSON/main/2_bundeslaender/3_mittel.geo.json
+wget -O data/raw/kreise.geojson https://raw.githubusercontent.com/isellsoap/deutschlandGeoJSON/main/4_kreise/3_mittel.geo.json
 python locate_areas.py
 python make_map.py
 ```
@@ -86,7 +94,7 @@ For the map: town positions from [GeoNames](https://www.geonames.org/) (CC BY 4.
 
 ## 📄 License
 
-The **code** is MIT licensed (see [LICENSE](LICENSE)). The **data** in `results/` is derived from the KVB Versorgungsatlas and belongs to the Kassenärztliche Vereinigung Bayerns. It is not covered by the MIT license.
+The **code** is MIT licensed (see [LICENSE](LICENSE)). The **data** in `data/processed/` is derived from the KVB Versorgungsatlas and belongs to the Kassenärztliche Vereinigung Bayerns. It is not covered by the MIT license.
 
 ## 📈 Status
 

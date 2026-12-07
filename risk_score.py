@@ -5,7 +5,7 @@ import pandas as pd
 # Below 75% supply, the official rules start an under-supply check for family doctors (Bedarfsplanungs-Richtlinie)
 THRESHOLD = 75
 
-df = pd.read_csv("results/bavaria_areas.csv")
+df = pd.read_csv("data/processed/bavaria_areas.csv")
 
 # Share of family doctors who are 60 or older
 df["share_60_plus"] = df["doctors_60_plus"] / df["doctors"]
@@ -17,7 +17,7 @@ df["under_supplied_today"] = df["supply_level_pct"] < THRESHOLD
 df["under_supplied_after"] = df["supply_after_retirement_pct"] < THRESHOLD
 
 df = df.sort_values("supply_after_retirement_pct")
-df.to_csv("results/risk_ranking.csv", index=False)
+df.to_csv("data/processed/risk_ranking.csv", index=False)
 
 print("Areas below 75% today:", df["under_supplied_today"].sum(), "of", len(df))
 print("Areas below 75% if 60+ retire:", df["under_supplied_after"].sum(), "of", len(df))
@@ -36,6 +36,6 @@ ax.set_title("Bavaria: 15 planning areas most at risk of a family doctor shortag
 ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.1), ncol=3, frameon=False)
 fig.text(0.01, 0.01, "Data: KVB Versorgungsatlas Hausaerzte, August 2026", fontsize=8, color="gray")
 plt.tight_layout()
-plt.savefig("results/top15_risk.png", dpi=150)
+plt.savefig("figures/top15_risk.png", dpi=150)
 print()
-print("Chart saved to results/top15_risk.png")
+print("Chart saved to figures/top15_risk.png")

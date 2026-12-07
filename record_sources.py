@@ -12,10 +12,10 @@ import os
 from datetime import date
 
 SOURCE_FILES = [
-    "data/kvb_hausaerzte_2026.pdf",
-    "data/DE.txt",
-    "data/bundeslaender.geojson",
-    "data/kreise.geojson",
+    "data/raw/kvb_hausaerzte_2026.pdf",
+    "data/raw/DE.txt",
+    "data/raw/bundeslaender.geojson",
+    "data/raw/kreise.geojson",
 ]
 OUTPUT_FILE = "checksums.sha256"
 
