@@ -48,10 +48,18 @@ assert df["doctors_60_plus"].le(df["doctors"]).all(), "More doctors aged 60+ tha
 assert df["average_age"].between(30, 75).all(), "Average age out of range"
 assert df["supply_level_pct"].between(0, 300).all(), "Supply level out of range"
 
-# 4. Spot check: Eggenfelden Sued must match the numbers in the PDF (pages 321-322)
+# 4. Age bands: all five present, adding up to 100%, and the 60+ band matches the doctor counts
+bands = ["age_under_45_pct", "age_45_49_pct", "age_50_54_pct", "age_55_59_pct", "age_60_plus_pct"]
+assert df[bands].sum(axis=1).between(99.5, 100.5).all(), "Age bands do not add up to 100%"
+share_60 = df["doctors_60_plus"] / df["doctors"] * 100
+assert (df["age_60_plus_pct"] - share_60).abs().max() < 0.1, "60+ band does not match the doctor counts"
+
+# 5. Spot check: Eggenfelden Sued must match the numbers in the PDF (pages 321-322)
 row = df[df["area"] == "Eggenfelden Süd"].iloc[0]
 expected = {"inhabitants": 41643, "doctors": 27, "doctors_fte": 23.25,
-            "supply_level_pct": 95.24, "doctors_60_plus": 15, "average_age": 57.9}
+            "supply_level_pct": 95.24, "doctors_60_plus": 15, "average_age": 57.9,
+            "age_under_45_pct": 18.5, "age_45_49_pct": 11.1, "age_50_54_pct": 3.7,
+            "age_55_59_pct": 11.1, "age_60_plus_pct": 55.6}
 for column, value in expected.items():
     assert abs(row[column] - value) < 0.001, f"Eggenfelden Süd {column}: {row[column]} != {value}"
 

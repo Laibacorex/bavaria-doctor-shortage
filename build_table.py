@@ -5,7 +5,7 @@ import re
 
 import pdfplumber
 
-from helpers import find, german_number
+from helpers import AGE_BANDS, age_bands_from_words, find, german_number
 
 PDF_FILE = "data/raw/kvb_hausaerzte_2026.pdf"
 OUTPUT_FILE = "data/processed/bavaria_areas.csv"
@@ -15,6 +15,8 @@ areas = {}
 with pdfplumber.open(PDF_FILE) as pdf:
     for page in pdf.pages:
         text = page.extract_text() or ""
+        # The age chart needs each number's position on the page, not just the text
+        words = page.extract_words() if "Informationen zu Alter" in text else []
         page.close()  # free memory after reading each page
         lines = text.split("\n")
         if len(lines) < 3:
@@ -42,9 +44,10 @@ with pdfplumber.open(PDF_FILE) as pdf:
             if (region, name) in areas:
                 areas[(region, name)]["doctors_60_plus"] = german_number(find(r"ab\s*60\s*Jahre\s*:\s*(\d+)", text))
                 areas[(region, name)]["average_age"] = german_number(find(r"Durchschnittsalter\s*der\s*Ärzte\s*([\d,]+)\s*Jahre", text))
+                areas[(region, name)].update(age_bands_from_words(words))
 
 columns = ["region", "area", "inhabitants", "doctors", "doctors_fte",
-           "supply_level_pct", "doctors_60_plus", "average_age"]
+           "supply_level_pct", "doctors_60_plus", "average_age"] + AGE_BANDS
 
 os.makedirs("data/processed", exist_ok=True)
 with open(OUTPUT_FILE, "w", newline="", encoding="utf-8") as f:

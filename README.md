@@ -78,13 +78,13 @@ On 7 August 2026, **16 areas had an active official finding**: 6 under-supply an
 
 ## 🛠️ How it works
 
-1. `build_table.py` reads all 442 pages of the KVB PDF with pdfplumber and extracts the numbers for every planning area into `data/processed/bavaria_areas.csv`.
+1. `build_table.py` reads all 442 pages of the KVB PDF with pdfplumber and extracts the numbers for every planning area into `data/processed/bavaria_areas.csv`, including the share of doctors in each of five age bands (under 45, 45–49, 50–54, 55–59, 60+). The age bands are read from the bar chart by the position of each number; a band with no doctors has no bar, so it is stored as 0% only when the printed bands add up to 100%.
 2. `risk_score.py` calculates the share of doctors aged 60+ and the worst-case supply level, saves `data/processed/risk_ranking.csv` and draws the chart.
-3. `check_data.py` first checks that the PDF is the exact edition this project used (its SHA-256 fingerprint, recorded by `record_sources.py`). Then it tests the extracted table: 204 areas, no empty cells, sensible values, and a spot check against the PDF.
+3. `check_data.py` first checks that the PDF is the exact edition this project used (its SHA-256 fingerprint, recorded by `record_sources.py`). Then it tests the extracted table: 204 areas, no empty cells, sensible values, age bands that add up to 100% and match the 60+ doctor count, and a spot check against the PDF.
 
    `tests/test_helpers.py` checks the small shared functions in `helpers.py` (German number format, the worst-case formula, town name matching) with 17 known answers.
 
-   `tests/test_extraction.py` goes further: a second, independent PDF reader (pypdfium2) re-reads all 204 areas and compares all 1,224 numbers with the table. It also checks that the doctor count is the same on both pages of each area.
+   `tests/test_extraction.py` goes further: a second, independent PDF reader (pypdfium2) re-reads all 204 areas and compares all 2,244 numbers with the table (11 per area, including the five age bands). It also checks that the doctor count is the same on both pages of each area.
 
 4. `locate_areas.py` finds a map position for each area by matching its name to a town in GeoNames, preferring towns in the same region. It places 203 of 204 areas.
 5. `make_map.py` draws the map of Bavaria with one dot per area.
@@ -101,7 +101,7 @@ wget -O data/raw/kvb_hausaerzte_2026.pdf https://www.kvb.de/fileadmin/kvb/Ueber-
 python record_sources.py   # first time only: saves the files' fingerprints
 python build_table.py
 python check_data.py
-python -m unittest discover -s tests   # 26 tests: helpers, official status, and a second PDF reader re-checks every number
+python -m unittest discover -s tests   # 29 tests: helpers, official status, and a second PDF reader re-checks every number
 python risk_score.py
 python official_status.py
 
