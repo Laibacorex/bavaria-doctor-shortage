@@ -1,2 +1,5 @@
 # SHA-256 fingerprints of the source files, recorded on 2026-12-07
 19dcbff0e1b17c37ccf617b8c4bec0c1a54ef159fe33cc33fa43550fbb36a059  data/raw/kvb_hausaerzte_2026.pdf
+96cc8e2194f8df63a3da4337f2c76a00273a608de770cd0a542ebd4d39b80808  data/raw/DE.txt
+c743a966f6c26519db0aba9ee63639a36466a9c33eb70cc1a0ca616e4ac73e93  data/raw/bundeslaender.geojson
+02bf7f4b0e3d5fabe5abb9a4eef8a88d03b30bcc7953d73a0f0e1a8dd9005f86  data/raw/kreise.geojson

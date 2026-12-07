@@ -26,7 +26,7 @@ Each file's SHA-256 fingerprint is saved in [`checksums.sha256`](checksums.sha25
 | Publisher | GeoNames |
 | URL | https://download.geonames.org/export/dump/DE.zip |
 | Edition used | Daily export; the file has no edition number |
-| Downloaded on | _add date_ |
+| Downloaded on | 6 Dec 2026 |
 | Saved as | `data/raw/DE.txt` (unzipped from `DE.zip`) |
 | Used by | `locate_areas.py` → `data/processed/area_locations.csv` |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
@@ -38,7 +38,7 @@ Each file's SHA-256 fingerprint is saved in [`checksums.sha256`](checksums.sha25
 | Publisher | isellsoap/deutschlandGeoJSON on GitHub |
 | URLs | https://raw.githubusercontent.com/isellsoap/deutschlandGeoJSON/main/2_bundeslaender/3_mittel.geo.json<br>https://raw.githubusercontent.com/isellsoap/deutschlandGeoJSON/main/4_kreise/3_mittel.geo.json |
 | Edition used | `main` branch; no version number |
-| Downloaded on | _add date_ |
+| Downloaded on | 6 Dec 2026 |
 | Saved as | `data/raw/bundeslaender.geojson`, `data/raw/kreise.geojson` |
 | Used by | `make_map.py` → `figures/risk_map.png` |
 | Licence | Not stated: the repository has no licence file (checked 7 Dec 2026). Its README names [DIVA-GIS](http://www.diva-gis.org/gdata) as the original source. Only used for the background drawing, never for numbers. |
