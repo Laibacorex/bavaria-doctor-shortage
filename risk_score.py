@@ -2,6 +2,8 @@
 import matplotlib.pyplot as plt
 import pandas as pd
 
+from helpers import worst_case_supply
+
 # Below 75% supply, the official rules start an under-supply check for family doctors (Bedarfsplanungs-Richtlinie)
 THRESHOLD = 75
 
@@ -11,7 +13,7 @@ df = pd.read_csv("data/processed/bavaria_areas.csv")
 df["share_60_plus"] = df["doctors_60_plus"] / df["doctors"]
 
 # Worst case: supply level if all doctors aged 60+ retired and nobody replaced them
-df["supply_after_retirement_pct"] = df["supply_level_pct"] * (1 - df["share_60_plus"])
+df["supply_after_retirement_pct"] = worst_case_supply(df["supply_level_pct"], df["doctors_60_plus"], df["doctors"])
 
 df["under_supplied_today"] = df["supply_level_pct"] < THRESHOLD
 df["under_supplied_after"] = df["supply_after_retirement_pct"] < THRESHOLD

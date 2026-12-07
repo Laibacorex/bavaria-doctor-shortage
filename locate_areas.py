@@ -1,16 +1,14 @@
 """Find map coordinates for every planning area by matching its name to a town in GeoNames."""
 import csv
-import re
 from collections import defaultdict
 
 import pandas as pd
 
+from helpers import name_variants
+
 # GeoNames codes for the seven Bavarian regions (Regierungsbezirke)
 REGION_CODES = {"Oberbayern": "091", "Niederbayern": "092", "Oberpfalz": "093", "Oberfranken": "094",
                 "Mittelfranken": "095", "Unterfranken": "096", "Schwaben": "097"}
-SUFFIXES = r"\s+(Nord|Süd|Ost|West|Mitte|Nordost|Nordwest|Südost|Südwest|Stadt|Land|Umland)$"
-ABBREVIATIONS = [(r"\bi\.d\.\s*", "in der "), (r"\ba\.d\.\s*", "an der "),
-                 (r"\bb\.\s*", "bei "), (r"\bi\.\s*", "im "), (r"\ba\.\s*", "am ")]
 
 # Load Bavarian towns and villages from GeoNames (feature class P = populated place, admin1 02 = Bavaria)
 cols = ["id", "name", "ascii", "alt", "lat", "lon", "fclass", "fcode", "cc", "cc2",
@@ -27,18 +25,6 @@ for i, row in places.iterrows():
     names = {row["name"]} | set(str(row["alt"]).split(","))
     for n in names:
         by_name[n].append(i)
-
-
-def name_variants(area):
-    """'Leipheim/Günzburg' -> 'Leipheim'; 'Neustadt b. Coburg' -> 'Neustadt bei Coburg', then 'Neustadt'."""
-    name = area.split("/")[0].strip()
-    no_brackets = re.sub(r"\s*\(.*?\)", "", name).strip()
-    name = re.sub(SUFFIXES, "", name)
-    expanded = name
-    for pattern, word in ABBREVIATIONS:
-        expanded = re.sub(pattern, word, expanded)
-    short = re.split(r"\s+(bei|an der|am|im|in der|in)\s+", expanded)[0]
-    return [name, expanded, short, no_brackets]
 
 
 def locate(area, region):
