@@ -5,7 +5,7 @@ These run in under a second and need no downloaded files:
 """
 import unittest
 
-from helpers import find, german_number, name_variants, worst_case_supply
+from helpers import age_bands_from_words, find, german_number, name_variants, worst_case_supply
 
 
 class TestGermanNumber(unittest.TestCase):
@@ -77,6 +77,41 @@ class TestNameVariants(unittest.TestCase):
 
     def test_brackets_removed(self):
         self.assertIn("Lindenberg", name_variants("Lindenberg (Allgäu)"))
+
+
+def word(text, x0, x1, top):
+    return {"text": text, "x0": x0, "x1": x1, "top": top}
+
+
+# Axis labels and bar labels with the positions they have on the Eggenfelden Süd page
+AXIS = [word("unter", 80, 104, 549), word("45", 107, 118, 549),
+        word("45", 177, 189, 549), word("bis", 192, 205, 549), word("49", 208, 219, 549),
+        word("50", 277, 288, 549), word("bis", 291, 304, 549), word("54", 307, 319, 549),
+        word("55", 376, 387, 549), word("bis", 390, 404, 549), word("59", 406, 418, 549),
+        word("60", 476, 488, 549), word("Jahre", 491, 516, 549)]
+AREA_BARS = [word("18,5%", 70, 97, 482), word("11,1%", 169, 196, 498), word("3,7%", 272, 294, 514),
+             word("11,1%", 368, 395, 498), word("55,6%", 467, 494, 403)]
+BAVARIA_BARS = [word("21,5%", 101, 128, 476), word("13,1%", 201, 228, 494), word("13,1%", 300, 327, 494),
+                word("15,2%", 399, 426, 489), word("37,1%", 499, 525, 443)]
+GENDER_CHART = [word("52%", 85, 109, 679)]  # below the axis: must be ignored
+
+
+class TestAgeBands(unittest.TestCase):
+
+    def test_eggenfelden_sued(self):
+        shares = age_bands_from_words(AXIS + AREA_BARS + BAVARIA_BARS + GENDER_CHART)
+        self.assertEqual(list(shares.values()), [18.5, 11.1, 3.7, 11.1, 55.6])
+
+    def test_band_without_doctors_is_zero(self):
+        # Like Dinkelsbühl: no bar printed for 45-49 and 50-54, the rest adds up to 100%
+        bars = [word("11,8%", 70, 97, 482), word("11,8%", 368, 395, 498), word("76,4%", 467, 494, 403)]
+        shares = age_bands_from_words(AXIS + bars + BAVARIA_BARS)
+        self.assertEqual(list(shares.values()), [11.8, 0.0, 0.0, 11.8, 76.4])
+
+    def test_missing_number_is_not_guessed(self):
+        # Printed bands add up to only 44.4%: a number was not read, so it stays empty
+        shares = age_bands_from_words(AXIS + AREA_BARS[:4] + BAVARIA_BARS)
+        self.assertIsNone(shares["age_60_plus_pct"])
 
 
 if __name__ == "__main__":

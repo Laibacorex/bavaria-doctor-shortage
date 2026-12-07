@@ -13,7 +13,7 @@ Each file's SHA-256 fingerprint is saved in [`checksums.sha256`](checksums.sha25
 | Edition used | August 2026, 442 pages, 48.4 MB (PDF metadata: created 27 Jul 2026, last modified 25 Aug 2026) |
 | Downloaded on | _add date_ |
 | Data as of | Doctor register 7 Aug 2026; inhabitants 31 Dec 2025 (Bayerisches Landesamt für Statistik), as printed on each page |
-| Verified | 7 Dec 2026: rebuilding `data/processed/bavaria_areas.csv` from this file gives a byte-identical table, and `tests/test_extraction.py` confirms all 1,224 numbers with a second PDF reader |
+| Verified | 7 Dec 2026: rebuilding `data/processed/bavaria_areas.csv` from this file gives a byte-identical table, and `tests/test_extraction.py` confirms all 2,244 numbers with a second PDF reader |
 | Saved as | `data/raw/kvb_hausaerzte_2026.pdf` |
 | Used by | `build_table.py` → `data/processed/bavaria_areas.csv` |
 | Licence | No open licence is stated. The content belongs to the KVB. The PDF is not redistributed here. |
@@ -64,6 +64,7 @@ Limits: decisions before 2022 are only included where a current programme cites 
 | Column in the results | Comes from |
 |---|---|
 | `inhabitants`, `doctors`, `doctors_fte`, `supply_level_pct`, `doctors_60_plus`, `average_age` | Copied from the KVB PDF |
+| `age_under_45_pct`, `age_45_49_pct`, `age_50_54_pct`, `age_55_59_pct`, `age_60_plus_pct` | Copied from the age chart in the KVB PDF (planning area bars, not all of Bavaria). 28 values are 0% because no bar is printed; this is only done when the printed bands add up to 100% |
 | `share_60_plus`, `supply_after_retirement_pct`, `under_supplied_today`, `under_supplied_after` | Calculated by this project (`risk_score.py`); not official KVB figures |
 | `official_status`, `decision_date` | Official decisions of the regional committee, collected by hand from KVB documents (see section 4) |
 | `lat`, `lon`, `matched_town` | Matched by this project from GeoNames town names (`locate_areas.py`) |

@@ -1,205 +1,205 @@
-region,area,inhabitants,doctors,doctors_fte,supply_level_pct,doctors_60_plus,average_age
-Oberbayern,Au i.d.Hallertau,22786.0,17.0,14.0,112.15,7.0,56.8
-Oberbayern,Bad Aibling,61637.0,47.0,41.15,110.98,19.0,54.9
-Oberbayern,Bad Reichenhall,32098.0,25.0,23.75,116.49,6.0,51.8
-Oberbayern,Bad Tölz,58233.0,42.0,38.55,110.46,18.0,58.3
-Oberbayern,Berchtesgaden,23369.0,23.0,19.0,130.05,10.0,54.0
-Oberbayern,Burghausen,49117.0,37.0,34.0,113.1,17.0,57.7
-Oberbayern,Dachau,132751.0,91.0,83.3,107.6,33.0,54.7
-Oberbayern,Dießen am Ammersee,34679.0,24.0,22.0,109.46,8.0,55.8
-Oberbayern,Ebersberg/Grafing,62221.0,46.0,41.25,115.15,19.0,56.1
-Oberbayern,Eichstätt,39056.0,21.0,18.25,83.57,12.0,58.8
-Oberbayern,Erding Nord,53576.0,34.0,30.0,98.92,9.0,50.9
-Oberbayern,Erding Süd,112179.0,81.0,68.5,107.88,18.0,53.0
-Oberbayern,Freilassing,57296.0,45.0,38.0,114.12,20.0,56.1
-Oberbayern,Freising,126656.0,81.0,73.15,106.35,35.0,55.9
-Oberbayern,Fürstenfeldbruck,98422.0,74.0,64.0,113.71,19.0,54.5
-Oberbayern,Garmisch-Partenkirchen,56788.0,59.0,48.73,139.5,19.0,53.5
-Oberbayern,Gmund/Tegernsee/Bad Wiessee/Rottach-Egern,28346.0,31.0,26.5,151.12,11.0,55.1
-Oberbayern,Holzkirchen,32017.0,27.0,21.0,116.9,10.0,56.4
-Oberbayern,Ingolstadt Nord,82135.0,57.0,52.5,110.09,23.0,54.2
-Oberbayern,Ingolstadt Stadt,140799.0,90.0,83.25,102.7,29.0,54.3
-Oberbayern,Ingolstadt Süd,74358.0,35.0,32.75,75.41,13.0,54.5
-Oberbayern,Landsberg am Lech,87628.0,64.0,57.25,113.83,19.0,53.3
-Oberbayern,Miesbach,36561.0,27.0,24.5,110.46,5.0,52.7
-Oberbayern,Moosburg a.d.Isar,34957.0,16.0,15.0,79.2,5.0,55.7
-Oberbayern,Mühldorf am Inn,79452.0,45.0,43.0,92.47,17.0,55.4
-Oberbayern,München,2117132.0,1544.0,1335.38,114.21,559.0,55.3
-Oberbayern,Murnau am Staffelsee,32562.0,29.0,22.8,118.57,8.0,52.6
-Oberbayern,Neuburg a.d.Donau,63398.0,41.0,37.5,100.17,13.0,54.4
-Oberbayern,Neuötting/Altötting,58396.0,37.0,34.0,98.76,14.0,54.8
-Oberbayern,Penzberg,30745.0,24.0,23.0,127.88,7.0,55.0
-Oberbayern,Pfaffenhofen a.d.Ilm,71785.0,50.0,44.25,109.46,21.0,56.3
-Oberbayern,Prien a.Chiemsee,76053.0,66.0,53.65,119.83,19.0,53.6
-Oberbayern,Raubling,55655.0,44.0,39.0,116.92,13.0,56.1
-Oberbayern,Rosenheim,95652.0,76.0,63.0,113.19,22.0,53.6
-Oberbayern,Ruhpolding,39412.0,32.0,29.5,119.77,14.0,55.9
-Oberbayern,Schongau/Peiting,46196.0,44.0,35.75,129.13,14.0,55.9
-Oberbayern,Schrobenhausen,35758.0,25.0,22.0,110.62,10.0,56.0
-Oberbayern,Starnberg,80196.0,69.0,58.3,123.22,21.0,55.8
-Oberbayern,Traunstein,58956.0,55.0,42.0,120.9,16.0,54.4
-Oberbayern,Trostberg/Traunreut,63562.0,53.0,44.4,116.47,23.0,54.9
-Oberbayern,Waldkraiburg,35297.0,26.0,22.25,102.79,10.0,56.3
-Oberbayern,Wasserburg am Inn,55206.0,41.0,34.5,108.26,12.0,53.9
-Oberbayern,Weilheim in Oberbayern,62300.0,44.0,40.0,106.78,20.0,56.0
-Oberbayern,Wolfratshausen/Geretsried,71848.0,53.0,47.5,111.89,16.0,53.6
-Oberfranken,Bamberg,77218.0,62.0,54.3,115.97,17.0,53.7
-Oberfranken,Bayreuth,83749.0,71.0,59.5,116.79,20.0,53.7
-Oberfranken,Burgebrach,30820.0,22.0,17.5,89.05,7.0,52.7
-Oberfranken,Coburg,110037.0,74.0,69.5,96.42,25.0,53.4
-Oberfranken,Forchheim,76282.0,56.0,52.75,111.22,12.0,52.6
-Oberfranken,Hallstadt,47619.0,30.0,29.0,95.9,13.0,54.9
-Oberfranken,Himmelkron,26807.0,22.0,20.75,114.06,11.0,55.2
-Oberfranken,Hirschaid,36524.0,22.0,20.5,90.28,9.0,56.8
-Oberfranken,Hof,84959.0,61.0,56.75,100.93,27.0,57.6
-Oberfranken,Hollfeld,27294.0,16.0,16.0,96.31,6.0,53.9
-Oberfranken,Kronach Nord,22738.0,17.0,16.0,98.8,9.0,58.1
-Oberfranken,Kronach Süd,41068.0,28.0,24.75,85.82,14.0,58.5
-Oberfranken,Kulmbach,44190.0,34.0,32.25,111.19,14.0,56.1
-Oberfranken,Lichtenfels,67114.0,52.0,47.25,107.19,19.0,54.2
-Oberfranken,Münchberg,28924.0,25.0,23.5,111.98,10.0,56.7
-Oberfranken,Naila,28496.0,26.0,23.25,116.37,14.0,59.4
-Oberfranken,Neustadt b. Coburg,14620.0,10.0,9.0,88.23,4.0,55.9
-Oberfranken,Pegnitz,35775.0,26.0,24.25,102.62,12.0,54.0
-Oberfranken,Scheßlitz,32356.0,25.0,24.0,117.25,9.0,54.5
-Oberfranken,Selb,24128.0,19.0,19.0,113.39,11.0,58.1
-Oberfranken,Speichersdorf,15933.0,9.0,8.75,88.49,1.0,49.4
-Oberfranken,Weidenberg,21887.0,20.0,18.0,117.94,5.0,52.1
-Oberfranken,Wunsiedel/Marktredwitz,50162.0,34.0,32.0,94.78,17.0,58.4
-Mittelfranken,Altdorf b.Nürnberg,109446.0,83.0,77.5,112.26,30.0,56.0
-Mittelfranken,Ansbach Nord,24981.0,11.0,11.0,72.89,7.0,59.9
-Mittelfranken,Ansbach Süd,102962.0,60.0,56.75,90.61,27.0,57.2
-Mittelfranken,Bad Windsheim,23816.0,18.0,17.0,111.9,12.0,60.2
-Mittelfranken,Dinkelsbühl,30634.0,17.0,15.5,84.08,13.0,61.8
-Mittelfranken,Eckental,41784.0,33.0,28.75,109.92,15.0,56.5
-Mittelfranken,Erlangen,116450.0,93.0,76.65,115.51,36.0,55.2
-Mittelfranken,Feuchtwangen,23803.0,12.0,10.75,74.42,5.0,59.1
-Mittelfranken,Fürth,131344.0,105.0,88.75,110.75,41.0,54.8
-Mittelfranken,Fürth Land,117787.0,95.0,85.0,111.54,37.0,55.6
-Mittelfranken,Gunzenhausen,34011.0,27.0,22.5,109.05,10.0,53.5
-Mittelfranken,Hersbruck,36038.0,27.0,26.0,113.58,12.0,57.1
-Mittelfranken,Herzogenaurach,41574.0,30.0,26.5,106.49,7.0,53.4
-Mittelfranken,Hilpoltstein,39170.0,32.0,27.0,112.53,14.0,58.6
-Mittelfranken,Höchstadt a.d.Aisch,42147.0,33.0,28.0,107.08,12.0,53.7
-Mittelfranken,Lauf a.d.Pegnitz,46354.0,32.0,29.75,101.61,11.0,54.9
-Mittelfranken,Neunkirchen a.Brand,48890.0,44.0,36.5,120.97,15.0,53.5
-Mittelfranken,Neustadt a.d.Aisch,47228.0,36.0,31.25,110.89,19.0,57.6
-Mittelfranken,Nürnberg,531159.0,423.0,356.4,110.33,160.0,55.4
-Mittelfranken,Roth,46337.0,34.0,31.0,109.54,16.0,57.8
-Mittelfranken,Rothenburg ob der Tauber,31168.0,18.0,18.0,97.08,8.0,57.7
-Mittelfranken,Scheinfeld,15755.0,9.0,9.0,96.26,3.0,55.9
-Mittelfranken,Schwabach,59849.0,47.0,41.75,112.43,17.0,55.1
-Mittelfranken,Uffenheim,13968.0,10.0,9.75,111.88,3.0,54.3
-Mittelfranken,Wassertrüdingen,17527.0,9.0,7.75,75.81,5.0,62.1
-Mittelfranken,Weißenburg,57362.0,43.0,40.75,116.02,20.0,57.0
-Unterfranken,Alzenau i. Unterfranken,45290.0,36.0,33.75,115.67,15.0,54.6
-Unterfranken,Aschaffenburg Stadt,73326.0,49.0,46.25,104.81,16.0,54.0
-Unterfranken,Aschaffenburg Umland,95881.0,76.0,69.0,115.4,24.0,52.1
-Unterfranken,Bad Brückenau,25664.0,19.0,17.25,105.15,8.0,57.6
-Unterfranken,Bad Kissingen,50669.0,40.0,34.25,104.81,23.0,59.7
-Unterfranken,Bad Königshofen i.Grabfeld,17097.0,12.0,10.5,95.93,7.0,57.8
-Unterfranken,Bad Neustadt a.d.Saale,44437.0,29.0,24.75,91.03,13.0,54.2
-Unterfranken,Ebern,26600.0,20.0,19.0,113.61,10.0,59.0
-Unterfranken,Gemünden am Main,21639.0,17.0,16.0,120.22,9.0,56.6
-Unterfranken,Gerolzhofen,16414.0,13.0,11.25,110.98,6.0,57.2
-Unterfranken,Hammelburg,26617.0,19.0,18.75,114.05,9.0,54.4
-Unterfranken,Haßfurt,56790.0,36.0,31.5,91.75,14.0,55.5
-Unterfranken,Karlstadt,36832.0,23.0,20.75,91.47,4.0,52.5
-Unterfranken,Kitzingen,91471.0,66.0,61.0,110.41,18.0,52.1
-Unterfranken,Lohr am Main,29439.0,18.0,16.55,88.11,4.0,52.5
-Unterfranken,Marktheidenfeld,36405.0,28.0,25.5,113.39,12.0,55.1
-Unterfranken,Mellrichstadt,17368.0,16.0,13.0,116.94,9.0,58.6
-Unterfranken,Miltenberg,47420.0,34.0,29.5,95.46,14.0,56.5
-Unterfranken,Obernburg/Elsenfeld/Erlenbach,67196.0,45.0,42.5,103.06,17.0,56.4
-Unterfranken,Ochsenfurt,35195.0,26.0,25.0,115.11,8.0,54.0
-Unterfranken,Schweinfurt Nord,44366.0,33.0,29.75,104.58,11.0,51.7
-Unterfranken,Schweinfurt Stadt,54539.0,46.0,37.5,107.55,17.0,55.7
-Unterfranken,Schweinfurt Süd,52828.0,36.0,32.75,95.85,15.0,53.6
-Unterfranken,Spessart,41079.0,29.0,28.0,111.39,7.0,52.1
-Unterfranken,Würzburg Ost,64525.0,52.0,44.55,117.36,19.0,54.9
-Unterfranken,Würzburg Stadt,133753.0,127.0,101.0,130.37,48.0,55.0
-Unterfranken,Würzburg West,61866.0,49.0,43.0,113.47,15.0,52.9
-Oberpfalz,Amberg,79499.0,59.0,53.75,105.31,21.0,54.3
-Oberpfalz,Bad Abbach,59052.0,45.0,40.25,110.7,12.0,52.1
-Oberpfalz,Burglengenfeld/Teublitz/Maxhütte-Haidhof,34870.0,29.0,24.0,114.1,7.0,49.2
-Oberpfalz,Cham,43046.0,34.0,30.75,110.61,12.0,54.9
-Oberpfalz,Furth i. Wald,20632.0,16.0,13.75,104.44,4.0,53.6
-Oberpfalz,Grafenwöhr,24784.0,16.0,15.75,104.16,2.0,50.5
-Oberpfalz,Kemnath,25011.0,17.0,16.5,111.51,8.0,59.1
-Oberpfalz,Kötzting,25450.0,21.0,18.0,110.19,9.0,54.5
-Oberpfalz,Nabburg,34772.0,25.0,22.75,108.88,11.0,55.0
-Oberpfalz,Neumarkt i.d. Oberpfalz,105334.0,79.0,69.5,107.82,26.0,53.6
-Oberpfalz,Neunburg vorm Wald,25143.0,22.0,19.75,123.95,10.0,57.4
-Oberpfalz,Neutraubling,31696.0,23.0,21.0,113.68,4.0,49.7
-Oberpfalz,Parsberg,33568.0,23.0,21.55,106.72,9.0,56.6
-Oberpfalz,Regensburg,151517.0,119.0,106.75,127.53,32.0,52.7
-Oberpfalz,Regenstauf,87389.0,66.0,60.0,112.02,16.0,51.2
-Oberpfalz,Roding,39013.0,29.0,25.5,106.15,12.0,55.5
-Oberpfalz,Schwandorf,54578.0,40.0,36.15,107.13,13.0,53.4
-Oberpfalz,Sulzbach-Rosenberg,33221.0,30.0,26.0,119.57,13.0,55.2
-Oberpfalz,Tirschenreuth,32643.0,21.0,19.75,91.25,5.0,53.7
-Oberpfalz,Vilseck,24853.0,14.0,13.5,85.75,7.0,57.9
-Oberpfalz,Vohenstrauß,27847.0,21.0,21.0,121.66,11.0,58.4
-Oberpfalz,Waldsassen,9814.0,7.0,7.0,116.12,1.0,45.1
-Oberpfalz,Weiden i.d.Oberpfalz,85479.0,59.0,57.5,108.85,23.0,55.0
-Oberpfalz,Wenzenbach,40384.0,30.0,27.0,112.16,11.0,55.1
-Niederbayern,Bogen,26248.0,20.0,18.5,113.16,5.0,53.3
-Niederbayern,Deggendorf,51818.0,33.0,29.5,92.06,11.0,54.3
-Niederbayern,Dingolfing,61031.0,37.0,33.5,91.3,14.0,52.9
-Niederbayern,Eggenfelden Nord,19071.0,11.0,9.75,85.51,7.0,57.9
-Niederbayern,Eggenfelden Süd,41643.0,27.0,23.25,95.24,15.0,57.9
-Niederbayern,Essenbach,50196.0,37.0,30.5,103.02,17.0,55.3
-Niederbayern,Freyung,47944.0,31.0,28.75,94.5,11.0,55.4
-Niederbayern,Fürstenzell,16348.0,16.0,12.25,115.8,6.0,52.3
-Niederbayern,Geiselhöring,17120.0,16.0,11.75,109.41,8.0,56.9
-Niederbayern,Geisenhausen,43340.0,24.0,23.0,90.54,10.0,54.6
-Niederbayern,Grafenau,30497.0,20.0,19.0,95.66,10.0,56.8
-Niederbayern,Hauzenberg,34353.0,26.0,25.0,123.09,8.0,51.1
-Niederbayern,Hengersberg,28020.0,14.0,13.0,75.26,5.0,54.4
-Niederbayern,Hutthurm,35721.0,27.0,24.15,115.6,14.0,57.4
-Niederbayern,Kelheim,38226.0,26.0,25.5,108.82,10.0,54.7
-Niederbayern,Landau a.d.Isar,35813.0,26.0,23.5,106.7,9.0,52.8
-Niederbayern,Landshut,102439.0,80.0,71.0,115.75,29.0,54.6
-Niederbayern,Mainburg,27966.0,17.0,17.25,110.04,7.0,53.2
-Niederbayern,Neustadt a.d.Donau/Abensberg,43462.0,31.0,26.75,106.71,9.0,51.2
-Niederbayern,Osterhofen,42048.0,33.0,30.0,111.32,13.0,55.3
-Niederbayern,Passau,53523.0,44.0,41.0,127.85,17.0,54.8
-Niederbayern,Pfarrkirchen,40979.0,31.0,28.0,110.73,13.0,56.1
-Niederbayern,Pocking/Ruhstorf a.d.Rott,55278.0,49.0,44.25,119.33,26.0,57.4
-Niederbayern,Regen,23853.0,24.0,19.0,123.45,13.0,59.6
-Niederbayern,Simbach am Inn,23141.0,14.0,13.5,92.57,4.0,57.5
-Niederbayern,Straubing,85203.0,59.0,56.0,107.95,23.0,55.2
-Niederbayern,Viechtach,28463.0,17.0,17.0,98.06,7.0,58.6
-Niederbayern,Vilsbiburg,33127.0,24.0,21.25,111.6,13.0,57.5
-Niederbayern,Vilshofen,52629.0,34.0,31.65,96.3,13.0,53.5
-Niederbayern,Wiesenfelden,23594.0,18.0,16.5,110.27,2.0,48.3
-Niederbayern,Zwiesel,24802.0,16.0,15.5,93.48,6.0,55.3
-Schwaben,Aichach,41669.0,36.0,29.0,119.8,12.0,53.5
-Schwaben,Augsburg,402297.0,273.0,256.15,108.42,109.0,55.2
-Schwaben,Bad Wörishofen,32423.0,25.0,22.3,108.36,11.0,56.8
-Schwaben,Dillingen a.d.Donau,56676.0,40.0,34.0,101.7,15.0,54.5
-Schwaben,Dinkelscherben,43136.0,24.0,22.5,89.16,10.0,55.6
-Schwaben,Donauwörth Nord,30108.0,22.0,20.0,108.03,7.0,54.8
-Schwaben,Donauwörth Süd,52287.0,45.0,36.0,111.83,14.0,53.5
-Schwaben,Friedberg,43429.0,28.0,25.5,97.9,12.0,54.4
-Schwaben,Füssen,48941.0,36.0,34.0,117.88,14.0,52.9
-Schwaben,Illertissen,32803.0,25.0,22.5,109.79,6.0,53.6
-Schwaben,Immenstadt im Allgäu/Sonthofen,68600.0,53.0,47.88,116.27,16.0,53.5
-Schwaben,Kaufbeuren,92008.0,67.0,58.0,105.97,23.0,54.8
-Schwaben,Kempten (Allgäu),137795.0,103.0,93.5,111.96,36.0,55.6
-Schwaben,Krumbach (Schwaben),41059.0,25.0,23.5,98.35,11.0,55.5
-Schwaben,Lauingen,38547.0,20.0,17.25,72.62,9.0,56.3
-Schwaben,Leipheim/Günzburg,88521.0,52.0,50.5,97.33,27.0,58.2
-Schwaben,Lindau (Bodensee),41831.0,35.0,32.0,126.75,15.0,57.7
-Schwaben,Lindenberg (Allgäu),40568.0,25.0,24.25,101.59,13.0,55.9
-Schwaben,Marktoberdorf,47398.0,34.0,30.75,110.11,14.0,54.5
-Schwaben,Meitingen,58291.0,41.0,34.75,103.89,13.0,53.7
-Schwaben,Memmingen Nord,31372.0,19.0,16.0,94.02,4.0,52.9
-Schwaben,Memmingen Süd,89266.0,54.0,50.25,94.74,19.0,53.2
-Schwaben,Mering,35941.0,22.0,20.5,98.72,11.0,56.4
-Schwaben,Mindelheim,38703.0,26.0,22.5,98.81,8.0,52.3
-Schwaben,Neu-Ulm,151026.0,112.0,101.5,109.41,44.0,54.2
-Schwaben,Nördlingen,36147.0,27.0,21.75,100.54,13.0,54.1
-Schwaben,Oberstdorf,16942.0,20.0,18.0,174.39,7.0,53.4
-Schwaben,Oettingen,20367.0,11.0,9.5,78.48,6.0,59.3
-Schwaben,Schwabmünchen,77685.0,53.0,49.75,110.24,15.0,53.2
+region,area,inhabitants,doctors,doctors_fte,supply_level_pct,doctors_60_plus,average_age,age_under_45_pct,age_45_49_pct,age_50_54_pct,age_55_59_pct,age_60_plus_pct
+Oberbayern,Au i.d.Hallertau,22786.0,17.0,14.0,112.15,7.0,56.8,23.5,17.6,0.0,17.6,41.2
+Oberbayern,Bad Aibling,61637.0,47.0,41.15,110.98,19.0,54.9,21.3,12.8,14.9,10.6,40.4
+Oberbayern,Bad Reichenhall,32098.0,25.0,23.75,116.49,6.0,51.8,32.0,12.0,16.0,16.0,24.0
+Oberbayern,Bad Tölz,58233.0,42.0,38.55,110.46,18.0,58.3,9.5,16.7,9.5,21.4,42.9
+Oberbayern,Berchtesgaden,23369.0,23.0,19.0,130.05,10.0,54.0,26.1,13.0,8.7,8.7,43.5
+Oberbayern,Burghausen,49117.0,37.0,34.0,113.1,17.0,57.7,10.8,10.8,8.1,24.3,45.9
+Oberbayern,Dachau,132751.0,91.0,83.3,107.6,33.0,54.7,20.9,14.3,14.3,14.3,36.3
+Oberbayern,Dießen am Ammersee,34679.0,24.0,22.0,109.46,8.0,55.8,12.5,16.7,20.8,16.7,33.3
+Oberbayern,Ebersberg/Grafing,62221.0,46.0,41.25,115.15,19.0,56.1,15.2,10.9,10.9,21.7,41.3
+Oberbayern,Eichstätt,39056.0,21.0,18.25,83.57,12.0,58.8,19.0,0.0,4.8,19.0,57.1
+Oberbayern,Erding Nord,53576.0,34.0,30.0,98.92,9.0,50.9,44.1,5.9,5.9,17.6,26.5
+Oberbayern,Erding Süd,112179.0,81.0,68.5,107.88,18.0,53.0,29.6,11.1,17.3,19.8,22.2
+Oberbayern,Freilassing,57296.0,45.0,38.0,114.12,20.0,56.1,15.6,15.6,8.9,15.6,44.4
+Oberbayern,Freising,126656.0,81.0,73.15,106.35,35.0,55.9,19.8,13.6,11.1,12.3,43.2
+Oberbayern,Fürstenfeldbruck,98422.0,74.0,64.0,113.71,19.0,54.5,17.6,16.2,18.9,21.6,25.7
+Oberbayern,Garmisch-Partenkirchen,56788.0,59.0,48.73,139.5,19.0,53.5,20.3,18.6,15.3,13.6,32.2
+Oberbayern,Gmund/Tegernsee/Bad Wiessee/Rottach-Egern,28346.0,31.0,26.5,151.12,11.0,55.1,19.4,9.7,9.7,25.8,35.5
+Oberbayern,Holzkirchen,32017.0,27.0,21.0,116.9,10.0,56.4,7.4,18.5,22.2,14.8,37.0
+Oberbayern,Ingolstadt Nord,82135.0,57.0,52.5,110.09,23.0,54.2,29.8,14.0,10.5,5.3,40.4
+Oberbayern,Ingolstadt Stadt,140799.0,90.0,83.25,102.7,29.0,54.3,16.7,20.0,13.3,17.8,32.2
+Oberbayern,Ingolstadt Süd,74358.0,35.0,32.75,75.41,13.0,54.5,28.6,2.9,5.7,25.7,37.1
+Oberbayern,Landsberg am Lech,87628.0,64.0,57.25,113.83,19.0,53.3,23.4,12.5,15.6,18.8,29.7
+Oberbayern,Miesbach,36561.0,27.0,24.5,110.46,5.0,52.7,14.8,22.2,18.5,25.9,18.5
+Oberbayern,Moosburg a.d.Isar,34957.0,16.0,15.0,79.2,5.0,55.7,18.8,6.3,6.3,37.5,31.3
+Oberbayern,Mühldorf am Inn,79452.0,45.0,43.0,92.47,17.0,55.4,24.4,13.3,11.1,13.3,37.8
+Oberbayern,München,2117132.0,1544.0,1335.38,114.21,559.0,55.3,18.7,13.7,15.2,16.2,36.2
+Oberbayern,Murnau am Staffelsee,32562.0,29.0,22.8,118.57,8.0,52.6,27.6,6.9,13.8,24.1,27.6
+Oberbayern,Neuburg a.d.Donau,63398.0,41.0,37.5,100.17,13.0,54.4,22.0,14.6,19.5,12.2,31.7
+Oberbayern,Neuötting/Altötting,58396.0,37.0,34.0,98.76,14.0,54.8,18.9,24.3,10.8,8.1,37.8
+Oberbayern,Penzberg,30745.0,24.0,23.0,127.88,7.0,55.0,12.5,16.7,16.7,25.0,29.2
+Oberbayern,Pfaffenhofen a.d.Ilm,71785.0,50.0,44.25,109.46,21.0,56.3,18.0,10.0,16.0,14.0,42.0
+Oberbayern,Prien a.Chiemsee,76053.0,66.0,53.65,119.83,19.0,53.6,21.2,18.2,15.2,16.7,28.8
+Oberbayern,Raubling,55655.0,44.0,39.0,116.92,13.0,56.1,9.1,22.7,22.7,15.9,29.5
+Oberbayern,Rosenheim,95652.0,76.0,63.0,113.19,22.0,53.6,21.1,17.1,17.1,15.8,28.9
+Oberbayern,Ruhpolding,39412.0,32.0,29.5,119.77,14.0,55.9,18.8,9.4,15.6,12.5,43.8
+Oberbayern,Schongau/Peiting,46196.0,44.0,35.75,129.13,14.0,55.9,9.1,11.4,22.7,25.0,31.8
+Oberbayern,Schrobenhausen,35758.0,25.0,22.0,110.62,10.0,56.0,12.0,20.0,12.0,16.0,40.0
+Oberbayern,Starnberg,80196.0,69.0,58.3,123.22,21.0,55.8,10.1,14.5,24.6,20.3,30.4
+Oberbayern,Traunstein,58956.0,55.0,42.0,120.9,16.0,54.4,12.7,29.1,5.5,23.6,29.1
+Oberbayern,Trostberg/Traunreut,63562.0,53.0,44.4,116.47,23.0,54.9,26.4,11.3,1.9,17.0,43.4
+Oberbayern,Waldkraiburg,35297.0,26.0,22.25,102.79,10.0,56.3,23.1,11.5,3.8,23.1,38.5
+Oberbayern,Wasserburg am Inn,55206.0,41.0,34.5,108.26,12.0,53.9,24.4,12.2,9.8,24.4,29.3
+Oberbayern,Weilheim in Oberbayern,62300.0,44.0,40.0,106.78,20.0,56.0,18.2,11.4,13.6,11.4,45.5
+Oberbayern,Wolfratshausen/Geretsried,71848.0,53.0,47.5,111.89,16.0,53.6,24.5,13.2,11.3,20.8,30.2
+Oberfranken,Bamberg,77218.0,62.0,54.3,115.97,17.0,53.7,16.1,22.6,17.7,16.1,27.4
+Oberfranken,Bayreuth,83749.0,71.0,59.5,116.79,20.0,53.7,19.7,19.7,16.9,15.5,28.2
+Oberfranken,Burgebrach,30820.0,22.0,17.5,89.05,7.0,52.7,36.4,18.2,4.5,9.1,31.8
+Oberfranken,Coburg,110037.0,74.0,69.5,96.42,25.0,53.4,27.0,13.5,9.5,16.2,33.8
+Oberfranken,Forchheim,76282.0,56.0,52.75,111.22,12.0,52.6,30.4,16.1,10.7,21.4,21.4
+Oberfranken,Hallstadt,47619.0,30.0,29.0,95.9,13.0,54.9,26.7,6.7,13.3,10.0,43.3
+Oberfranken,Himmelkron,26807.0,22.0,20.75,114.06,11.0,55.2,31.8,4.5,9.1,4.5,50.0
+Oberfranken,Hirschaid,36524.0,22.0,20.5,90.28,9.0,56.8,9.1,18.2,18.2,13.6,40.9
+Oberfranken,Hof,84959.0,61.0,56.75,100.93,27.0,57.6,16.4,4.9,9.8,24.6,44.3
+Oberfranken,Hollfeld,27294.0,16.0,16.0,96.31,6.0,53.9,25.0,12.5,0.0,25.0,37.5
+Oberfranken,Kronach Nord,22738.0,17.0,16.0,98.8,9.0,58.1,23.5,11.8,5.9,5.9,52.9
+Oberfranken,Kronach Süd,41068.0,28.0,24.75,85.82,14.0,58.5,25.0,3.6,10.7,10.7,50.0
+Oberfranken,Kulmbach,44190.0,34.0,32.25,111.19,14.0,56.1,20.6,2.9,11.8,23.5,41.2
+Oberfranken,Lichtenfels,67114.0,52.0,47.25,107.19,19.0,54.2,23.1,13.5,19.2,7.7,36.5
+Oberfranken,Münchberg,28924.0,25.0,23.5,111.98,10.0,56.7,28.0,4.0,16.0,12.0,40.0
+Oberfranken,Naila,28496.0,26.0,23.25,116.37,14.0,59.4,11.5,15.4,3.8,15.4,53.8
+Oberfranken,Neustadt b. Coburg,14620.0,10.0,9.0,88.23,4.0,55.9,20.0,0.0,10.0,30.0,40.0
+Oberfranken,Pegnitz,35775.0,26.0,24.25,102.62,12.0,54.0,30.8,11.5,0.0,11.5,46.2
+Oberfranken,Scheßlitz,32356.0,25.0,24.0,117.25,9.0,54.5,24.0,12.0,12.0,16.0,36.0
+Oberfranken,Selb,24128.0,19.0,19.0,113.39,11.0,58.1,15.8,15.8,5.3,5.3,57.9
+Oberfranken,Speichersdorf,15933.0,9.0,8.75,88.49,1.0,49.4,44.4,11.1,11.1,22.2,11.1
+Oberfranken,Weidenberg,21887.0,20.0,18.0,117.94,5.0,52.1,20.0,20.0,25.0,10.0,25.0
+Oberfranken,Wunsiedel/Marktredwitz,50162.0,34.0,32.0,94.78,17.0,58.4,14.7,14.7,11.8,8.8,50.0
+Mittelfranken,Altdorf b.Nürnberg,109446.0,83.0,77.5,112.26,30.0,56.0,15.7,13.3,12.0,22.9,36.1
+Mittelfranken,Ansbach Nord,24981.0,11.0,11.0,72.89,7.0,59.9,9.1,9.1,9.1,9.1,63.6
+Mittelfranken,Ansbach Süd,102962.0,60.0,56.75,90.61,27.0,57.2,15.0,11.7,11.7,16.7,45.0
+Mittelfranken,Bad Windsheim,23816.0,18.0,17.0,111.9,12.0,60.2,5.6,11.1,16.7,0.0,66.7
+Mittelfranken,Dinkelsbühl,30634.0,17.0,15.5,84.08,13.0,61.8,11.8,0.0,0.0,11.8,76.5
+Mittelfranken,Eckental,41784.0,33.0,28.75,109.92,15.0,56.5,15.2,6.1,21.2,12.1,45.5
+Mittelfranken,Erlangen,116450.0,93.0,76.65,115.51,36.0,55.2,19.4,8.6,15.1,18.3,38.7
+Mittelfranken,Feuchtwangen,23803.0,12.0,10.75,74.42,5.0,59.1,16.7,8.3,25.0,8.3,41.7
+Mittelfranken,Fürth,131344.0,105.0,88.75,110.75,41.0,54.8,19.0,13.3,18.1,10.5,39.0
+Mittelfranken,Fürth Land,117787.0,95.0,85.0,111.54,37.0,55.6,14.7,21.1,13.7,11.6,38.9
+Mittelfranken,Gunzenhausen,34011.0,27.0,22.5,109.05,10.0,53.5,25.9,3.7,22.2,11.1,37.0
+Mittelfranken,Hersbruck,36038.0,27.0,26.0,113.58,12.0,57.1,11.1,11.1,25.9,7.4,44.4
+Mittelfranken,Herzogenaurach,41574.0,30.0,26.5,106.49,7.0,53.4,13.3,23.3,13.3,26.7,23.3
+Mittelfranken,Hilpoltstein,39170.0,32.0,27.0,112.53,14.0,58.6,18.8,3.1,6.3,28.1,43.8
+Mittelfranken,Höchstadt a.d.Aisch,42147.0,33.0,28.0,107.08,12.0,53.7,27.3,9.1,15.2,12.1,36.4
+Mittelfranken,Lauf a.d.Pegnitz,46354.0,32.0,29.75,101.61,11.0,54.9,25.0,6.3,12.5,21.9,34.4
+Mittelfranken,Neunkirchen a.Brand,48890.0,44.0,36.5,120.97,15.0,53.5,20.5,6.8,25.0,13.6,34.1
+Mittelfranken,Neustadt a.d.Aisch,47228.0,36.0,31.25,110.89,19.0,57.6,16.7,8.3,8.3,13.9,52.8
+Mittelfranken,Nürnberg,531159.0,423.0,356.4,110.33,160.0,55.4,17.0,14.4,15.4,15.4,37.8
+Mittelfranken,Roth,46337.0,34.0,31.0,109.54,16.0,57.8,11.8,14.7,11.8,14.7,47.1
+Mittelfranken,Rothenburg ob der Tauber,31168.0,18.0,18.0,97.08,8.0,57.7,5.6,27.8,0.0,22.2,44.4
+Mittelfranken,Scheinfeld,15755.0,9.0,9.0,96.26,3.0,55.9,22.2,11.1,11.1,22.2,33.3
+Mittelfranken,Schwabach,59849.0,47.0,41.75,112.43,17.0,55.1,21.3,10.6,12.8,19.1,36.2
+Mittelfranken,Uffenheim,13968.0,10.0,9.75,111.88,3.0,54.3,20.0,10.0,20.0,20.0,30.0
+Mittelfranken,Wassertrüdingen,17527.0,9.0,7.75,75.81,5.0,62.1,11.1,11.1,11.1,11.1,55.6
+Mittelfranken,Weißenburg,57362.0,43.0,40.75,116.02,20.0,57.0,20.9,7.0,4.7,20.9,46.5
+Unterfranken,Alzenau i. Unterfranken,45290.0,36.0,33.75,115.67,15.0,54.6,22.2,13.9,11.1,11.1,41.7
+Unterfranken,Aschaffenburg Stadt,73326.0,49.0,46.25,104.81,16.0,54.0,28.6,8.2,18.4,12.2,32.7
+Unterfranken,Aschaffenburg Umland,95881.0,76.0,69.0,115.4,24.0,52.1,30.3,11.8,15.8,10.5,31.6
+Unterfranken,Bad Brückenau,25664.0,19.0,17.25,105.15,8.0,57.6,21.1,10.5,5.3,21.1,42.1
+Unterfranken,Bad Kissingen,50669.0,40.0,34.25,104.81,23.0,59.7,12.5,7.5,17.5,5.0,57.5
+Unterfranken,Bad Königshofen i.Grabfeld,17097.0,12.0,10.5,95.93,7.0,57.8,33.3,0.0,0.0,8.3,58.3
+Unterfranken,Bad Neustadt a.d.Saale,44437.0,29.0,24.75,91.03,13.0,54.2,34.5,10.3,3.4,6.9,44.8
+Unterfranken,Ebern,26600.0,20.0,19.0,113.61,10.0,59.0,5.0,20.0,10.0,15.0,50.0
+Unterfranken,Gemünden am Main,21639.0,17.0,16.0,120.22,9.0,56.6,17.6,11.8,5.9,11.8,52.9
+Unterfranken,Gerolzhofen,16414.0,13.0,11.25,110.98,6.0,57.2,30.8,0.0,15.4,7.7,46.2
+Unterfranken,Hammelburg,26617.0,19.0,18.75,114.05,9.0,54.4,36.8,10.5,0.0,5.3,47.4
+Unterfranken,Haßfurt,56790.0,36.0,31.5,91.75,14.0,55.5,27.8,11.1,11.1,11.1,38.9
+Unterfranken,Karlstadt,36832.0,23.0,20.75,91.47,4.0,52.5,26.1,13.0,26.1,17.4,17.4
+Unterfranken,Kitzingen,91471.0,66.0,61.0,110.41,18.0,52.1,30.3,12.1,12.1,18.2,27.3
+Unterfranken,Lohr am Main,29439.0,18.0,16.55,88.11,4.0,52.5,27.8,22.2,5.6,22.2,22.2
+Unterfranken,Marktheidenfeld,36405.0,28.0,25.5,113.39,12.0,55.1,28.6,7.1,7.1,14.3,42.9
+Unterfranken,Mellrichstadt,17368.0,16.0,13.0,116.94,9.0,58.6,31.3,0.0,0.0,12.5,56.3
+Unterfranken,Miltenberg,47420.0,34.0,29.5,95.46,14.0,56.5,20.6,11.8,8.8,17.6,41.2
+Unterfranken,Obernburg/Elsenfeld/Erlenbach,67196.0,45.0,42.5,103.06,17.0,56.4,15.6,15.6,6.7,24.4,37.8
+Unterfranken,Ochsenfurt,35195.0,26.0,25.0,115.11,8.0,54.0,23.1,3.8,15.4,26.9,30.8
+Unterfranken,Schweinfurt Nord,44366.0,33.0,29.75,104.58,11.0,51.7,36.4,21.2,0.0,9.1,33.3
+Unterfranken,Schweinfurt Stadt,54539.0,46.0,37.5,107.55,17.0,55.7,23.9,4.3,15.2,19.6,37.0
+Unterfranken,Schweinfurt Süd,52828.0,36.0,32.75,95.85,15.0,53.6,41.7,2.8,8.3,5.6,41.7
+Unterfranken,Spessart,41079.0,29.0,28.0,111.39,7.0,52.1,31.0,13.8,10.3,20.7,24.1
+Unterfranken,Würzburg Ost,64525.0,52.0,44.55,117.36,19.0,54.9,26.9,17.3,11.5,7.7,36.5
+Unterfranken,Würzburg Stadt,133753.0,127.0,101.0,130.37,48.0,55.0,22.8,12.6,14.2,12.6,37.8
+Unterfranken,Würzburg West,61866.0,49.0,43.0,113.47,15.0,52.9,28.6,16.3,12.2,12.2,30.6
+Oberpfalz,Amberg,79499.0,59.0,53.75,105.31,21.0,54.3,18.6,25.4,5.1,15.3,35.6
+Oberpfalz,Bad Abbach,59052.0,45.0,40.25,110.7,12.0,52.1,31.1,6.7,20.0,15.6,26.7
+Oberpfalz,Burglengenfeld/Teublitz/Maxhütte-Haidhof,34870.0,29.0,24.0,114.1,7.0,49.2,37.9,24.1,6.9,6.9,24.1
+Oberpfalz,Cham,43046.0,34.0,30.75,110.61,12.0,54.9,23.5,14.7,14.7,11.8,35.3
+Oberpfalz,Furth i. Wald,20632.0,16.0,13.75,104.44,4.0,53.6,18.8,18.8,25.0,12.5,25.0
+Oberpfalz,Grafenwöhr,24784.0,16.0,15.75,104.16,2.0,50.5,31.3,25.0,12.5,18.8,12.5
+Oberpfalz,Kemnath,25011.0,17.0,16.5,111.51,8.0,59.1,11.8,0.0,29.4,11.8,47.1
+Oberpfalz,Kötzting,25450.0,21.0,18.0,110.19,9.0,54.5,38.1,4.8,4.8,9.5,42.9
+Oberpfalz,Nabburg,34772.0,25.0,22.75,108.88,11.0,55.0,20.0,16.0,8.0,12.0,44.0
+Oberpfalz,Neumarkt i.d. Oberpfalz,105334.0,79.0,69.5,107.82,26.0,53.6,31.6,10.1,8.9,16.5,32.9
+Oberpfalz,Neunburg vorm Wald,25143.0,22.0,19.75,123.95,10.0,57.4,27.3,9.1,4.5,13.6,45.5
+Oberpfalz,Neutraubling,31696.0,23.0,21.0,113.68,4.0,49.7,30.4,8.7,30.4,13.0,17.4
+Oberpfalz,Parsberg,33568.0,23.0,21.55,106.72,9.0,56.6,26.1,0.0,17.4,17.4,39.1
+Oberpfalz,Regensburg,151517.0,119.0,106.75,127.53,32.0,52.7,21.0,26.1,10.9,15.1,26.9
+Oberpfalz,Regenstauf,87389.0,66.0,60.0,112.02,16.0,51.2,28.8,18.2,16.7,12.1,24.2
+Oberpfalz,Roding,39013.0,29.0,25.5,106.15,12.0,55.5,20.7,10.3,24.1,3.4,41.4
+Oberpfalz,Schwandorf,54578.0,40.0,36.15,107.13,13.0,53.4,35.0,12.5,12.5,7.5,32.5
+Oberpfalz,Sulzbach-Rosenberg,33221.0,30.0,26.0,119.57,13.0,55.2,26.7,10.0,13.3,6.7,43.3
+Oberpfalz,Tirschenreuth,32643.0,21.0,19.75,91.25,5.0,53.7,28.6,9.5,9.5,28.6,23.8
+Oberpfalz,Vilseck,24853.0,14.0,13.5,85.75,7.0,57.9,14.3,7.1,21.4,7.1,50.0
+Oberpfalz,Vohenstrauß,27847.0,21.0,21.0,121.66,11.0,58.4,14.3,9.5,9.5,14.3,52.4
+Oberpfalz,Waldsassen,9814.0,7.0,7.0,116.12,1.0,45.1,57.1,0.0,28.6,0.0,14.3
+Oberpfalz,Weiden i.d.Oberpfalz,85479.0,59.0,57.5,108.85,23.0,55.0,23.7,6.8,13.6,16.9,39.0
+Oberpfalz,Wenzenbach,40384.0,30.0,27.0,112.16,11.0,55.1,16.7,6.7,23.3,16.7,36.7
+Niederbayern,Bogen,26248.0,20.0,18.5,113.16,5.0,53.3,40.0,5.0,10.0,20.0,25.0
+Niederbayern,Deggendorf,51818.0,33.0,29.5,92.06,11.0,54.3,24.2,21.2,15.2,6.1,33.3
+Niederbayern,Dingolfing,61031.0,37.0,33.5,91.3,14.0,52.9,29.7,10.8,10.8,10.8,37.8
+Niederbayern,Eggenfelden Nord,19071.0,11.0,9.75,85.51,7.0,57.9,18.2,9.1,9.1,0.0,63.6
+Niederbayern,Eggenfelden Süd,41643.0,27.0,23.25,95.24,15.0,57.9,18.5,11.1,3.7,11.1,55.6
+Niederbayern,Essenbach,50196.0,37.0,30.5,103.02,17.0,55.3,27.0,16.2,2.7,8.1,45.9
+Niederbayern,Freyung,47944.0,31.0,28.75,94.5,11.0,55.4,19.4,12.9,9.7,22.6,35.5
+Niederbayern,Fürstenzell,16348.0,16.0,12.25,115.8,6.0,52.3,31.3,12.5,6.3,12.5,37.5
+Niederbayern,Geiselhöring,17120.0,16.0,11.75,109.41,8.0,56.9,25.0,6.3,18.8,0.0,50.0
+Niederbayern,Geisenhausen,43340.0,24.0,23.0,90.54,10.0,54.6,20.8,12.5,16.7,8.3,41.7
+Niederbayern,Grafenau,30497.0,20.0,19.0,95.66,10.0,56.8,15.0,10.0,5.0,20.0,50.0
+Niederbayern,Hauzenberg,34353.0,26.0,25.0,123.09,8.0,51.1,34.6,19.2,7.7,7.7,30.8
+Niederbayern,Hengersberg,28020.0,14.0,13.0,75.26,5.0,54.4,14.3,28.6,14.3,7.1,35.7
+Niederbayern,Hutthurm,35721.0,27.0,24.15,115.6,14.0,57.4,18.5,11.1,11.1,7.4,51.9
+Niederbayern,Kelheim,38226.0,26.0,25.5,108.82,10.0,54.7,15.4,3.8,11.5,30.8,38.5
+Niederbayern,Landau a.d.Isar,35813.0,26.0,23.5,106.7,9.0,52.8,34.6,23.1,0.0,7.7,34.6
+Niederbayern,Landshut,102439.0,80.0,71.0,115.75,29.0,54.6,25.0,10.0,12.5,16.3,36.3
+Niederbayern,Mainburg,27966.0,17.0,17.25,110.04,7.0,53.2,29.4,5.9,11.8,11.8,41.2
+Niederbayern,Neustadt a.d.Donau/Abensberg,43462.0,31.0,26.75,106.71,9.0,51.2,38.7,19.4,6.5,6.5,29.0
+Niederbayern,Osterhofen,42048.0,33.0,30.0,111.32,13.0,55.3,24.2,9.1,18.2,9.1,39.4
+Niederbayern,Passau,53523.0,44.0,41.0,127.85,17.0,54.8,18.2,22.7,6.8,13.6,38.6
+Niederbayern,Pfarrkirchen,40979.0,31.0,28.0,110.73,13.0,56.1,19.4,19.4,6.5,12.9,41.9
+Niederbayern,Pocking/Ruhstorf a.d.Rott,55278.0,49.0,44.25,119.33,26.0,57.4,30.6,4.1,10.2,2.0,53.1
+Niederbayern,Regen,23853.0,24.0,19.0,123.45,13.0,59.6,12.5,20.8,4.2,8.3,54.2
+Niederbayern,Simbach am Inn,23141.0,14.0,13.5,92.57,4.0,57.5,0.0,21.4,35.7,14.3,28.6
+Niederbayern,Straubing,85203.0,59.0,56.0,107.95,23.0,55.2,20.3,8.5,15.3,16.9,39.0
+Niederbayern,Viechtach,28463.0,17.0,17.0,98.06,7.0,58.6,11.8,5.9,5.9,35.3,41.2
+Niederbayern,Vilsbiburg,33127.0,24.0,21.25,111.6,13.0,57.5,33.3,8.3,0.0,4.2,54.2
+Niederbayern,Vilshofen,52629.0,34.0,31.65,96.3,13.0,53.5,38.2,2.9,14.7,5.9,38.2
+Niederbayern,Wiesenfelden,23594.0,18.0,16.5,110.27,2.0,48.3,44.4,11.1,11.1,22.2,11.1
+Niederbayern,Zwiesel,24802.0,16.0,15.5,93.48,6.0,55.3,25.0,12.5,6.3,18.8,37.5
+Schwaben,Aichach,41669.0,36.0,29.0,119.8,12.0,53.5,19.4,22.2,13.9,11.1,33.3
+Schwaben,Augsburg,402297.0,273.0,256.15,108.42,109.0,55.2,19.4,11.4,13.6,15.8,39.9
+Schwaben,Bad Wörishofen,32423.0,25.0,22.3,108.36,11.0,56.8,28.0,8.0,4.0,16.0,44.0
+Schwaben,Dillingen a.d.Donau,56676.0,40.0,34.0,101.7,15.0,54.5,22.5,17.5,15.0,7.5,37.5
+Schwaben,Dinkelscherben,43136.0,24.0,22.5,89.16,10.0,55.6,16.7,12.5,16.7,12.5,41.7
+Schwaben,Donauwörth Nord,30108.0,22.0,20.0,108.03,7.0,54.8,27.3,18.2,9.1,13.6,31.8
+Schwaben,Donauwörth Süd,52287.0,45.0,36.0,111.83,14.0,53.5,24.4,6.7,20.0,17.8,31.1
+Schwaben,Friedberg,43429.0,28.0,25.5,97.9,12.0,54.4,25.0,10.7,10.7,10.7,42.9
+Schwaben,Füssen,48941.0,36.0,34.0,117.88,14.0,52.9,36.1,5.6,5.6,13.9,38.9
+Schwaben,Illertissen,32803.0,25.0,22.5,109.79,6.0,53.6,28.0,12.0,20.0,16.0,24.0
+Schwaben,Immenstadt im Allgäu/Sonthofen,68600.0,53.0,47.88,116.27,16.0,53.5,26.4,9.4,9.4,24.5,30.2
+Schwaben,Kaufbeuren,92008.0,67.0,58.0,105.97,23.0,54.8,14.9,17.9,19.4,13.4,34.3
+Schwaben,Kempten (Allgäu),137795.0,103.0,93.5,111.96,36.0,55.6,22.3,10.7,10.7,21.4,35.0
+Schwaben,Krumbach (Schwaben),41059.0,25.0,23.5,98.35,11.0,55.5,28.0,4.0,4.0,20.0,44.0
+Schwaben,Lauingen,38547.0,20.0,17.25,72.62,9.0,56.3,10.0,25.0,10.0,10.0,45.0
+Schwaben,Leipheim/Günzburg,88521.0,52.0,50.5,97.33,27.0,58.2,17.3,11.5,9.6,9.6,51.9
+Schwaben,Lindau (Bodensee),41831.0,35.0,32.0,126.75,15.0,57.7,17.1,17.1,5.7,17.1,42.9
+Schwaben,Lindenberg (Allgäu),40568.0,25.0,24.25,101.59,13.0,55.9,20.0,8.0,4.0,16.0,52.0
+Schwaben,Marktoberdorf,47398.0,34.0,30.75,110.11,14.0,54.5,35.3,5.9,8.8,8.8,41.2
+Schwaben,Meitingen,58291.0,41.0,34.75,103.89,13.0,53.7,17.1,24.4,14.6,12.2,31.7
+Schwaben,Memmingen Nord,31372.0,19.0,16.0,94.02,4.0,52.9,31.6,0.0,21.1,26.3,21.1
+Schwaben,Memmingen Süd,89266.0,54.0,50.25,94.74,19.0,53.2,24.1,14.8,9.3,16.7,35.2
+Schwaben,Mering,35941.0,22.0,20.5,98.72,11.0,56.4,22.7,9.1,9.1,9.1,50.0
+Schwaben,Mindelheim,38703.0,26.0,22.5,98.81,8.0,52.3,30.8,23.1,7.7,7.7,30.8
+Schwaben,Neu-Ulm,151026.0,112.0,101.5,109.41,44.0,54.2,27.7,10.7,14.3,8.0,39.3
+Schwaben,Nördlingen,36147.0,27.0,21.75,100.54,13.0,54.1,37.0,0.0,7.4,7.4,48.1
+Schwaben,Oberstdorf,16942.0,20.0,18.0,174.39,7.0,53.4,15.0,25.0,15.0,10.0,35.0
+Schwaben,Oettingen,20367.0,11.0,9.5,78.48,6.0,59.3,18.2,0.0,9.1,18.2,54.5
+Schwaben,Schwabmünchen,77685.0,53.0,49.75,110.24,15.0,53.2,26.4,22.6,7.5,15.1,28.3
