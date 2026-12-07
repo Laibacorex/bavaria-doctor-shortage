@@ -5,8 +5,8 @@ import re
 
 import pdfplumber
 
-PDF_FILE = "data/kvb_hausaerzte_2026.pdf"
-OUTPUT_FILE = "results/bavaria_areas.csv"
+PDF_FILE = "data/raw/kvb_hausaerzte_2026.pdf"
+OUTPUT_FILE = "data/processed/bavaria_areas.csv"
 
 
 def german_number(text):
@@ -58,7 +58,7 @@ with pdfplumber.open(PDF_FILE) as pdf:
 columns = ["region", "area", "inhabitants", "doctors", "doctors_fte",
            "supply_level_pct", "doctors_60_plus", "average_age"]
 
-os.makedirs("results", exist_ok=True)
+os.makedirs("data/processed", exist_ok=True)
 with open(OUTPUT_FILE, "w", newline="", encoding="utf-8") as f:
     writer = csv.DictWriter(f, fieldnames=columns)
     writer.writeheader()

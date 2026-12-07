@@ -8,8 +8,8 @@ from matplotlib.colors import TwoSlopeNorm
 
 THRESHOLD = 75
 
-risk = pd.read_csv("results/risk_ranking.csv")
-loc = pd.read_csv("results/area_locations.csv")
+risk = pd.read_csv("data/processed/risk_ranking.csv")
+loc = pd.read_csv("data/processed/area_locations.csv")
 df = risk.merge(loc[["area", "region", "lat", "lon"]], on=["area", "region"])
 
 # Areas that share one town (e.g. Eggenfelden Nord and Sued) are spread in a small circle so all dots show
@@ -31,11 +31,11 @@ def outlines(geometry):
 fig, ax = plt.subplots(figsize=(10, 10))
 
 # District borders (light) and the Bavarian border (dark)
-for feature in json.load(open("data/kreise.geojson"))["features"]:
+for feature in json.load(open("data/raw/kreise.geojson"))["features"]:
     if feature["properties"]["NAME_1"] == "Bayern":
         for ring in outlines(feature["geometry"]):
             ax.plot([p[0] for p in ring], [p[1] for p in ring], color="#dddddd", linewidth=0.5, zorder=1)
-for feature in json.load(open("data/bundeslaender.geojson"))["features"]:
+for feature in json.load(open("data/raw/bundeslaender.geojson"))["features"]:
     if feature["properties"]["name"] == "Bayern":
         for ring in outlines(feature["geometry"]):
             ax.plot([p[0] for p in ring], [p[1] for p in ring], color="#555555", linewidth=1.2, zorder=2)
@@ -64,5 +64,5 @@ ax.set_title("Bavaria: where family doctor supply is most at risk", fontsize=14,
 ax.text(0, -0.01, "Data: KVB Versorgungsatlas Hausaerzte (Aug 2026). Places: GeoNames. Borders: deutschlandGeoJSON. "
          "Dots mark the main town of each planning area.", fontsize=7, color="gray",
         transform=ax.transAxes, va="top")
-plt.savefig("results/risk_map.png", dpi=150, bbox_inches="tight")
-print("Map saved to results/risk_map.png with", len(df), "areas")
+plt.savefig("figures/risk_map.png", dpi=150, bbox_inches="tight")
+print("Map saved to figures/risk_map.png with", len(df), "areas")

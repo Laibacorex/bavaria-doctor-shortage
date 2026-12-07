@@ -1,6 +1,6 @@
 # Data sources
 
-Every number in this project comes from the files below. None of them are stored in this repository: download them into `data/` with the commands in the [README](README.md#️-how-to-run).
+Every number in this project comes from the files below. None of them are stored in this repository: download them into `data/raw/` with the commands in the [README](README.md#️-how-to-run).
 
 Each file's SHA-256 fingerprint is saved in [`checksums.sha256`](checksums.sha256) by `record_sources.py`. A fingerprint changes if even one byte of the file changes, so it shows whether you have exactly the same edition. `check_data.py` stops if the KVB PDF does not match.
 
@@ -12,9 +12,9 @@ Each file's SHA-256 fingerprint is saved in [`checksums.sha256`](checksums.sha25
 | URL | https://www.kvb.de/fileadmin/kvb/Ueber-uns/Versorgungssituation/Versorgungsatlas/KVB-Versorgungsatlas-Hausaerzte.pdf |
 | Edition used | August 2026, 442 pages, 48.4 MB (PDF metadata: created 27 Jul 2026, last modified 25 Aug 2026) |
 | Downloaded on | _add date_ |
-| Verified | 7 Dec 2026: rebuilding `results/bavaria_areas.csv` from this file gives a byte-identical table |
-| Saved as | `data/kvb_hausaerzte_2026.pdf` |
-| Used by | `build_table.py` → `results/bavaria_areas.csv` |
+| Verified | 7 Dec 2026: rebuilding `data/processed/bavaria_areas.csv` from this file gives a byte-identical table |
+| Saved as | `data/raw/kvb_hausaerzte_2026.pdf` |
+| Used by | `build_table.py` → `data/processed/bavaria_areas.csv` |
 | Licence | No open licence is stated. The content belongs to the KVB. The PDF is not redistributed here. |
 
 **Important:** the KVB replaces this PDF at the same URL when a new edition comes out. Downloading it again later may give different numbers, and `check_data.py` will then stop with a fingerprint error.
@@ -27,8 +27,8 @@ Each file's SHA-256 fingerprint is saved in [`checksums.sha256`](checksums.sha25
 | URL | https://download.geonames.org/export/dump/DE.zip |
 | Edition used | Daily export; the file has no edition number |
 | Downloaded on | _add date_ |
-| Saved as | `data/DE.txt` (unzipped from `DE.zip`) |
-| Used by | `locate_areas.py` → `results/area_locations.csv` |
+| Saved as | `data/raw/DE.txt` (unzipped from `DE.zip`) |
+| Used by | `locate_areas.py` → `data/processed/area_locations.csv` |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## 3. deutschlandGeoJSON: state and district borders (map background)
@@ -39,8 +39,8 @@ Each file's SHA-256 fingerprint is saved in [`checksums.sha256`](checksums.sha25
 | URLs | https://raw.githubusercontent.com/isellsoap/deutschlandGeoJSON/main/2_bundeslaender/3_mittel.geo.json<br>https://raw.githubusercontent.com/isellsoap/deutschlandGeoJSON/main/4_kreise/3_mittel.geo.json |
 | Edition used | `main` branch; no version number |
 | Downloaded on | _add date_ |
-| Saved as | `data/bundeslaender.geojson`, `data/kreise.geojson` |
-| Used by | `make_map.py` → `results/risk_map.png` |
+| Saved as | `data/raw/bundeslaender.geojson`, `data/raw/kreise.geojson` |
+| Used by | `make_map.py` → `figures/risk_map.png` |
 | Licence | Not stated: the repository has no licence file (checked 7 Dec 2026). Its README names [DIVA-GIS](http://www.diva-gis.org/gdata) as the original source. Only used for the background drawing, never for numbers. |
 
 ## Official numbers vs. this project's own calculations
