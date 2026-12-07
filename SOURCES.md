@@ -1,0 +1,53 @@
+# Data sources
+
+Every number in this project comes from the files below. None of them are stored in this repository: download them into `data/` with the commands in the [README](README.md#️-how-to-run).
+
+Each file's SHA-256 fingerprint is saved in [`checksums.sha256`](checksums.sha256) by `record_sources.py`. A fingerprint changes if even one byte of the file changes, so it shows whether you have exactly the same edition. `check_data.py` stops if the KVB PDF does not match.
+
+## 1. KVB Versorgungsatlas Hausärzte (main data)
+
+| | |
+|---|---|
+| Publisher | Kassenärztliche Vereinigung Bayerns (KVB) |
+| URL | https://www.kvb.de/fileadmin/kvb/Ueber-uns/Versorgungssituation/Versorgungsatlas/KVB-Versorgungsatlas-Hausaerzte.pdf |
+| Edition used | August 2026, 442 pages |
+| Downloaded on | _add date_ |
+| Saved as | `data/kvb_hausaerzte_2026.pdf` |
+| Used by | `build_table.py` → `results/bavaria_areas.csv` |
+| Licence | No open licence is stated. The content belongs to the KVB. The PDF is not redistributed here. |
+
+**Important:** the KVB replaces this PDF at the same URL when a new edition comes out. Downloading it again later may give different numbers, and `check_data.py` will then stop with a fingerprint error.
+
+## 2. GeoNames: towns in Germany (map positions)
+
+| | |
+|---|---|
+| Publisher | GeoNames |
+| URL | https://download.geonames.org/export/dump/DE.zip |
+| Edition used | Daily export; the file has no edition number |
+| Downloaded on | _add date_ |
+| Saved as | `data/DE.txt` (unzipped from `DE.zip`) |
+| Used by | `locate_areas.py` → `results/area_locations.csv` |
+| Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+## 3. deutschlandGeoJSON: state and district borders (map background)
+
+| | |
+|---|---|
+| Publisher | isellsoap/deutschlandGeoJSON on GitHub |
+| URLs | https://raw.githubusercontent.com/isellsoap/deutschlandGeoJSON/main/2_bundeslaender/3_mittel.geo.json<br>https://raw.githubusercontent.com/isellsoap/deutschlandGeoJSON/main/4_kreise/3_mittel.geo.json |
+| Edition used | `main` branch; no version number |
+| Downloaded on | _add date_ |
+| Saved as | `data/bundeslaender.geojson`, `data/kreise.geojson` |
+| Used by | `make_map.py` → `results/risk_map.png` |
+| Licence | Not stated: the repository has no licence file (checked 7 Dec 2026). Its README names [DIVA-GIS](http://www.diva-gis.org/gdata) as the original source. Only used for the background drawing, never for numbers. |
+
+## Official numbers vs. this project's own calculations
+
+| Column in the results | Comes from |
+|---|---|
+| `inhabitants`, `doctors`, `doctors_fte`, `supply_level_pct`, `doctors_60_plus`, `average_age` | Copied from the KVB PDF |
+| `share_60_plus`, `supply_after_retirement_pct`, `under_supplied_today`, `under_supplied_after` | Calculated by this project (`risk_score.py`); not official KVB figures |
+| `lat`, `lon`, `matched_town` | Matched by this project from GeoNames town names (`locate_areas.py`) |
+
+`under_supplied_today` only means "below 75%". It is not the official under-supply decision, which a regional committee makes (see the README's limitations).
